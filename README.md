@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**152** 篇
+- 已完成独立调研：**153** 篇
 - 月报覆盖论文：**245** 篇
-- 每日记录：**109** 期
+- 每日记录：**110** 期
 - 月度归档：**9** 期
-- 主分类分布：[AF](docs/categories.md#af) 3、[AT](docs/categories.md#at) 20、[CU](docs/categories.md#cu) 3、[EA](docs/categories.md#ea) 2、[EV](docs/categories.md#ev) 71、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 9、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 12、[SY](docs/categories.md#sy) 8、[TU](docs/categories.md#tu) 2
+- 主分类分布：[AF](docs/categories.md#af) 3、[AT](docs/categories.md#at) 20、[CU](docs/categories.md#cu) 3、[EA](docs/categories.md#ea) 2、[EV](docs/categories.md#ev) 72、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 9、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 12、[SY](docs/categories.md#sy) 8、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2026-11-30](daily/2026-11-30.md)
 - [2026-11-29](daily/2026-11-29.md)
 - [2026-11-28](daily/2026-11-28.md)
 - [2026-11-27](daily/2026-11-27.md)
@@ -41,12 +42,12 @@
 - [2026-11-23](daily/2026-11-23.md)
 - [2026-11-22](daily/2026-11-22.md)
 - [2026-11-21](daily/2026-11-21.md)
-- [2026-11-20](daily/2026-11-20.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-11-30 | [EV](docs/categories.md#ev) | [模型重要，还是 Agent Harness 重要](papers/2026/11/2611.32946.md) | [2611.32946](https://arxiv.org/abs/2611.32946) |
 | 2026-11-29 | [MA](docs/categories.md#ma) | [并行子 Agent 何时值得开启](papers/2026/11/2611.33893.md) | [2611.33893](https://arxiv.org/abs/2611.33893) |
 | 2026-11-28 | [EV](docs/categories.md#ev) | [科研 Agent 是否真的超过专家方案](papers/2026/11/2611.34646.md) | [2611.34646](https://arxiv.org/abs/2611.34646) |
 | 2026-11-27 | [EV](docs/categories.md#ev) | [长期任务流如何检验 Agent 自我演化](papers/2026/11/2611.34400.md) | [2611.34400](https://arxiv.org/abs/2611.34400) |
@@ -66,7 +67,6 @@
 | 2026-11-14 | [AT](docs/categories.md#at) | [决策模型如何充当 Actor、Judge 与 Teacher](papers/2026/11/2611.17167.md) | [2611.17167](https://arxiv.org/abs/2611.17167) |
 | 2026-11-14 | [EV](docs/categories.md#ev) | [Agent 评测器为何互相矛盾](papers/2026/11/2611.14581.md) | [2611.14581](https://arxiv.org/abs/2611.14581) |
 | 2026-11-12 | [KM](docs/categories.md#km) | [让 Agent 记忆保留证据回路](papers/2026/11/2611.14320.md) | [2611.14320](https://arxiv.org/abs/2611.14320) |
-| 2026-11-11 | [EV](docs/categories.md#ev) | [工作流编排是一种独立能力](papers/2026/11/2611.12856.md) | [2611.12856](https://arxiv.org/abs/2611.12856) |
 
 ### 月度归档
 

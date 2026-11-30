@@ -7,6 +7,7 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-11-30 | [EV](../docs/categories.en.md#ev) | [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](2026/11/2611.32946.en.md) | [2611.32946](https://arxiv.org/abs/2611.32946) |
 | 2026-11-29 | [MA](../docs/categories.en.md#ma) | [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction](2026/11/2611.33893.en.md) | [2611.33893](https://arxiv.org/abs/2611.33893) |
 | 2026-11-28 | [EV](../docs/categories.en.md#ev) | [REE: A Scientific Research Entrance Exam for AI Agents](2026/11/2611.34646.en.md) | [2611.34646](https://arxiv.org/abs/2611.34646) |
 | 2026-11-27 | [EV](../docs/categories.en.md#ev) | [EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams](2026/11/2611.34400.en.md) | [2611.34400](https://arxiv.org/abs/2611.34400) |
