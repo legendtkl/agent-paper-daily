@@ -1,8 +1,8 @@
-# 2026 AI Agent paper trends｜January–October
+# 2026 AI Agent paper trends｜January–November
 
 English | [中文](2026-trends.md)
 
-> This page extends the 165-paper January–July historical backfill with 41 daily selections from August, 37 from September, and 43 from October. These archive policies differ and do not form a complete arXiv bibliometric study; counts and category shares must not be interpreted as field-wide popularity.
+> This page extends the 165-paper January–July historical backfill with 41 daily selections from August, 37 from September, 43 from October, and 35 from November. These archive policies differ and do not form a complete arXiv bibliometric study; counts and category shares must not be interpreted as field-wide popularity.
 
 ## Monthly trajectory
 
@@ -18,6 +18,7 @@ English | [中文](2026-trends.md)
 | August | 41 | Daily curation, real harnesses, and engineering verification | The archive moved from historical backfill to a daily-selection policy centered on auditable run records, independent notes, and community evidence. | [2026-08](https://bytedance.larkoffice.com/docx/USZYd7cxWomYp2xj3fZcRaWDnQc) |
 | September | 37 | Harnesses, execution environments, evaluation infrastructure, and cost | Evaluation expanded from final answers to tool schemas, traces, environments, delivery constraints, and budgets. | [2026-09](../monthly/2026-09.en.md) |
 | October | 43 | Auditable harnesses, execution feedback, authorization, and process evaluation | Harnesses became generatable and evolvable, while evaluation separated evidence, traces, scaffolding, permission, and business outcomes. | [2026-10](../monthly/2026-10.en.md) |
+| November | 35 | Execution process, persistent state, recovery, and external evidence | Evaluation moved from final answers to prefixes, checkpoints, sequential state, and scorers; assurance moved further outside the Agent's own narrative. | [2026-11](../monthly/2026-11.en.md) |
 
 ## Cross-month trends
 
@@ -53,9 +54,13 @@ The September sample shows that the same model can behave very differently under
 
 ActiveSaddler, Doc2Harness, RSIHub, and The Trinity directly select harness-training tasks, generate scaffolding, or organize recursive improvement. ToxicBench, SpecGAP, AuthorizationBench, TraceTrial-Bench, and AgentDrift show that terminal success can coexist with false evidence, lost requirements, harness failures, unauthorized action, or boundary drift after learning. Evaluation therefore needs a joint record of the model, harness, verifier, authorization source, and learning state. This conclusion comes from 43 curated daily selections and does not estimate field-wide trend strength.
 
+### 9. November makes recovery, persistent state, and external proof evaluation targets
+
+Prefix Executability, ReplayRCA, SecondChance, BOBA-Bench, and multi-step SWE score prefixes, recovery checkpoints, and sequential repository state. Memory injection, WikiTrace, GrepMem, handoff summaries, and EvoLink report both the capability gains and contamination risks of persistent state. Truthgate, SPILLWAY, and evaluator-disagreement studies move completion signatures, typed identity, isolated tests, and cross-evaluator evidence outside the Agent's control. This conclusion comes from 35 curated daily selections, 22 of which use EV as the primary category, so it is structurally biased toward evaluation research.
+
 ## Method and evidence changes
 
-| Research layer | Common starting point | Change observed from January to October | Open problem |
+| Research layer | Common starting point | Change observed from January to November | Open problem |
 |---|---|---|---|
 | Training | Fixed trajectories and sparse terminal rewards | Decisive-step signals, self-generated experience, executable verification, and harness-native RL | Reward bias, environment exploits, cost, and transfer |
 | Memory | External retrieval modules | Learnable writes, active forgetting, provenance, cross-Agent transfer, and native state | Compression loss, deletion proof, privacy, and common evaluation |
@@ -65,8 +70,8 @@ ActiveSaddler, Doc2Harness, RSIHub, and The Trinity directly select harness-trai
 
 ## Interpretation limits
 
-- January–July contains 165 historical backfills, while August through October use deduplicated daily selections. Neither scope estimates field-wide volume or growth.
-- January–July has no complete historical daily-selection pipeline. August through October have daily records, but curated counts still do not measure publication activity.
+- January–July contains 165 historical backfills, while August through November use deduplicated daily selections. Neither scope estimates field-wide volume or growth.
+- January–July has no complete historical daily-selection pipeline. August through November have daily records, but curated counts still do not measure publication activity.
 - Most experimental results are author-reported. The archive checks metadata, paper evidence, and some artifacts, but does not independently reproduce every headline experiment.
 - Preprints may change. Code, data, licenses, and community responses require continuing review.
 - Community activity is evidence of distribution, not a substitute for technical validity.
