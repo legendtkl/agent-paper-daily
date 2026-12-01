@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-01 | [EV](../docs/categories.md#ev) | [跨服务委派为何仍不会主动澄清](2026/12/2611.37957.md) | [2611.37957](https://arxiv.org/abs/2611.37957) |
+| 2026-12-01 | [LT](../docs/categories.md#lt) | [一次用户反馈如何驱动部署后学习](2026/12/2611.35765.md) | [2611.35765](https://arxiv.org/abs/2611.35765) |
 | 2026-11-30 | [EV](../docs/categories.md#ev) | [模型重要，还是 Agent Harness 重要](2026/11/2611.32946.md) | [2611.32946](https://arxiv.org/abs/2611.32946) |
 | 2026-11-29 | [MA](../docs/categories.md#ma) | [并行子 Agent 何时值得开启](2026/11/2611.33893.md) | [2611.33893](https://arxiv.org/abs/2611.33893) |
 | 2026-11-28 | [EV](../docs/categories.md#ev) | [科研 Agent 是否真的超过专家方案](2026/11/2611.34646.md) | [2611.34646](https://arxiv.org/abs/2611.34646) |

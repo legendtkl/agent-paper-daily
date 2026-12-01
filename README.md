@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**153** 篇
-- 月报覆盖论文：**245** 篇
-- 每日记录：**110** 期
-- 月度归档：**9** 期
-- 主分类分布：[AF](docs/categories.md#af) 3、[AT](docs/categories.md#at) 20、[CU](docs/categories.md#cu) 3、[EA](docs/categories.md#ea) 2、[EV](docs/categories.md#ev) 72、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 9、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 12、[SY](docs/categories.md#sy) 8、[TU](docs/categories.md#tu) 2
+- 已完成独立调研：**155** 篇
+- 月报覆盖论文：**280** 篇
+- 每日记录：**111** 期
+- 月度归档：**10** 期
+- 主分类分布：[AF](docs/categories.md#af) 3、[AT](docs/categories.md#at) 20、[CU](docs/categories.md#cu) 3、[EA](docs/categories.md#ea) 2、[EV](docs/categories.md#ev) 73、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 10、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 12、[SY](docs/categories.md#sy) 8、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2026-12-01](daily/2026-12-01.md)
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-11-29](daily/2026-11-29.md)
 - [2026-11-28](daily/2026-11-28.md)
@@ -41,12 +42,13 @@
 - [2026-11-24](daily/2026-11-24.md)
 - [2026-11-23](daily/2026-11-23.md)
 - [2026-11-22](daily/2026-11-22.md)
-- [2026-11-21](daily/2026-11-21.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-01 | [EV](docs/categories.md#ev) | [跨服务委派为何仍不会主动澄清](papers/2026/12/2611.37957.md) | [2611.37957](https://arxiv.org/abs/2611.37957) |
+| 2026-12-01 | [LT](docs/categories.md#lt) | [一次用户反馈如何驱动部署后学习](papers/2026/12/2611.35765.md) | [2611.35765](https://arxiv.org/abs/2611.35765) |
 | 2026-11-30 | [EV](docs/categories.md#ev) | [模型重要，还是 Agent Harness 重要](papers/2026/11/2611.32946.md) | [2611.32946](https://arxiv.org/abs/2611.32946) |
 | 2026-11-29 | [MA](docs/categories.md#ma) | [并行子 Agent 何时值得开启](papers/2026/11/2611.33893.md) | [2611.33893](https://arxiv.org/abs/2611.33893) |
 | 2026-11-28 | [EV](docs/categories.md#ev) | [科研 Agent 是否真的超过专家方案](papers/2026/11/2611.34646.md) | [2611.34646](https://arxiv.org/abs/2611.34646) |
@@ -65,11 +67,10 @@
 | 2026-11-17 | [EV](docs/categories.md#ev) | [WebArena-Pro：可复现的多模态 Web Agent 基准](papers/2026/11/2611.17955.md) | [2611.17955](https://arxiv.org/abs/2611.17955) |
 | 2026-11-17 | [SS](docs/categories.md#ss) | [持续执行为何让 Agent 越过规则](papers/2026/11/2611.17460.md) | [2611.17460](https://arxiv.org/abs/2611.17460) |
 | 2026-11-14 | [AT](docs/categories.md#at) | [决策模型如何充当 Actor、Judge 与 Teacher](papers/2026/11/2611.17167.md) | [2611.17167](https://arxiv.org/abs/2611.17167) |
-| 2026-11-14 | [EV](docs/categories.md#ev) | [Agent 评测器为何互相矛盾](papers/2026/11/2611.14581.md) | [2611.14581](https://arxiv.org/abs/2611.14581) |
-| 2026-11-12 | [KM](docs/categories.md#km) | [让 Agent 记忆保留证据回路](papers/2026/11/2611.14320.md) | [2611.14320](https://arxiv.org/abs/2611.14320) |
 
 ### 月度归档
 
+- [2026-11](monthly/2026-11.md)
 - [2026-10](monthly/2026-10.md)
 - [2026-09](monthly/2026-09.md)
 - [2026-07](monthly/2026-07.md)

@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **153**
-- Papers covered by monthly reports: **245**
-- Daily updates: **110**
-- Monthly reports: **9**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 3, [AT](docs/categories.en.md#at) 20, [CU](docs/categories.en.md#cu) 3, [EA](docs/categories.en.md#ea) 2, [EV](docs/categories.en.md#ev) 72, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 9, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 12, [SY](docs/categories.en.md#sy) 8, [TU](docs/categories.en.md#tu) 2
+- Independent research notes: **155**
+- Papers covered by monthly reports: **280**
+- Daily updates: **111**
+- Monthly reports: **10**
+- Primary-category distribution: [AF](docs/categories.en.md#af) 3, [AT](docs/categories.en.md#at) 20, [CU](docs/categories.en.md#cu) 3, [EA](docs/categories.en.md#ea) 2, [EV](docs/categories.en.md#ev) 73, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 10, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 12, [SY](docs/categories.en.md#sy) 8, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-01](daily/2026-12-01.en.md)
 - [2026-11-30](daily/2026-11-30.en.md)
 - [2026-11-29](daily/2026-11-29.en.md)
 - [2026-11-28](daily/2026-11-28.en.md)
@@ -41,12 +42,13 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-11-24](daily/2026-11-24.en.md)
 - [2026-11-23](daily/2026-11-23.en.md)
 - [2026-11-22](daily/2026-11-22.en.md)
-- [2026-11-21](daily/2026-11-21.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-01 | [EV](docs/categories.en.md#ev) | [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](papers/2026/12/2611.37957.en.md) | [2611.37957](https://arxiv.org/abs/2611.37957) |
+| 2026-12-01 | [LT](docs/categories.en.md#lt) | [Agent Learning from Single-Feedback Deployment Experience](papers/2026/12/2611.35765.en.md) | [2611.35765](https://arxiv.org/abs/2611.35765) |
 | 2026-11-30 | [EV](docs/categories.en.md#ev) | [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](papers/2026/11/2611.32946.en.md) | [2611.32946](https://arxiv.org/abs/2611.32946) |
 | 2026-11-29 | [MA](docs/categories.en.md#ma) | [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction](papers/2026/11/2611.33893.en.md) | [2611.33893](https://arxiv.org/abs/2611.33893) |
 | 2026-11-28 | [EV](docs/categories.en.md#ev) | [REE: A Scientific Research Entrance Exam for AI Agents](papers/2026/11/2611.34646.en.md) | [2611.34646](https://arxiv.org/abs/2611.34646) |
@@ -65,11 +67,10 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-11-17 | [EV](docs/categories.en.md#ev) | [WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents](papers/2026/11/2611.17955.en.md) | [2611.17955](https://arxiv.org/abs/2611.17955) |
 | 2026-11-17 | [SS](docs/categories.en.md#ss) | [Unfinished-Bench: Measuring Rule Violations by Persistent Agents in Realistic Work Environments](papers/2026/11/2611.17460.en.md) | [2611.17460](https://arxiv.org/abs/2611.17460) |
 | 2026-11-14 | [AT](docs/categories.en.md#at) | [Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](papers/2026/11/2611.17167.en.md) | [2611.17167](https://arxiv.org/abs/2611.17167) |
-| 2026-11-14 | [EV](docs/categories.en.md#ev) | [When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench](papers/2026/11/2611.14581.en.md) | [2611.14581](https://arxiv.org/abs/2611.14581) |
-| 2026-11-12 | [KM](docs/categories.en.md#km) | [Don't Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in LLM Agents](papers/2026/11/2611.14320.en.md) | [2611.14320](https://arxiv.org/abs/2611.14320) |
 
 ### Monthly reports
 
+- [2026-11](monthly/2026-11.en.md)
 - [2026-10](monthly/2026-10.en.md)
 - [2026-09](monthly/2026-09.en.md)
 - [2026-07](monthly/2026-07.en.md)
