@@ -7,6 +7,7 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-02 | [EV](../docs/categories.md#ev) | [同一模型为何因 Harness 改变而修复不同 Issue](2026/12/2611.38385.md) | [2611.38385](https://arxiv.org/abs/2611.38385) |
 | 2026-12-01 | [EV](../docs/categories.md#ev) | [跨服务委派为何仍不会主动澄清](2026/12/2611.37957.md) | [2611.37957](https://arxiv.org/abs/2611.37957) |
 | 2026-12-01 | [LT](../docs/categories.md#lt) | [一次用户反馈如何驱动部署后学习](2026/12/2611.35765.md) | [2611.35765](https://arxiv.org/abs/2611.35765) |
 | 2026-11-30 | [EV](../docs/categories.md#ev) | [模型重要，还是 Agent Harness 重要](2026/11/2611.32946.md) | [2611.32946](https://arxiv.org/abs/2611.32946) |
