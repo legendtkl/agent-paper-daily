@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-03 | [AF](../docs/categories.en.md#af) | [Freehand: The Bitter Lesson Comes to Agent Harnesses](2026/12/2612.02442.en.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |
+| 2026-12-03 | [EV](../docs/categories.en.md#ev) | [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](2026/12/2612.01881.en.md) | [2612.01881](https://arxiv.org/abs/2612.01881) |
 | 2026-12-02 | [EV](../docs/categories.en.md#ev) | [What Compact MoE Models Reveal About Coding Harnesses](2026/12/2611.38385.en.md) | [2611.38385](https://arxiv.org/abs/2611.38385) |
 | 2026-12-01 | [EV](../docs/categories.en.md#ev) | [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](2026/12/2611.37957.en.md) | [2611.37957](https://arxiv.org/abs/2611.37957) |
 | 2026-12-01 | [LT](../docs/categories.en.md#lt) | [Agent Learning from Single-Feedback Deployment Experience](2026/12/2611.35765.en.md) | [2611.35765](https://arxiv.org/abs/2611.35765) |

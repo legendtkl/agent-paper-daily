@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-03 | [AF](../docs/categories.md#af) | [让强模型自己决定：Freehand 的极简 Agent Harness](2026/12/2612.02442.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |
+| 2026-12-03 | [EV](../docs/categories.md#ev) | [事务与并发压力下，Agent 会不会悄悄写坏数据库](2026/12/2612.01881.md) | [2612.01881](https://arxiv.org/abs/2612.01881) |
 | 2026-12-02 | [EV](../docs/categories.md#ev) | [同一模型为何因 Harness 改变而修复不同 Issue](2026/12/2611.38385.md) | [2611.38385](https://arxiv.org/abs/2611.38385) |
 | 2026-12-01 | [EV](../docs/categories.md#ev) | [跨服务委派为何仍不会主动澄清](2026/12/2611.37957.md) | [2611.37957](https://arxiv.org/abs/2611.37957) |
 | 2026-12-01 | [LT](../docs/categories.md#lt) | [一次用户反馈如何驱动部署后学习](2026/12/2611.35765.md) | [2611.35765](https://arxiv.org/abs/2611.35765) |
