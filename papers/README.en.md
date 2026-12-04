@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-04 | [CU](../docs/categories.en.md#cu) | [Grounded Policy Learning for Computer Use Agents](2026/12/2612.04357.en.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |
+| 2026-12-04 | [AT](../docs/categories.en.md#at) | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](2026/12/2612.02821.en.md) | [2612.02821](https://arxiv.org/abs/2612.02821) |
 | 2026-12-03 | [AF](../docs/categories.en.md#af) | [Freehand: The Bitter Lesson Comes to Agent Harnesses](2026/12/2612.02442.en.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |
 | 2026-12-03 | [EV](../docs/categories.en.md#ev) | [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](2026/12/2612.01881.en.md) | [2612.01881](https://arxiv.org/abs/2612.01881) |
 | 2026-12-02 | [EV](../docs/categories.en.md#ev) | [What Compact MoE Models Reveal About Coding Harnesses](2026/12/2611.38385.en.md) | [2611.38385](https://arxiv.org/abs/2611.38385) |

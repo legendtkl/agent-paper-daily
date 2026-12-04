@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **158**
+- Independent research notes: **160**
 - Papers covered by monthly reports: **280**
-- Daily updates: **113**
+- Daily updates: **114**
 - Monthly reports: **10**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 20, [CU](docs/categories.en.md#cu) 3, [EA](docs/categories.en.md#ea) 2, [EV](docs/categories.en.md#ev) 75, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 10, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 12, [SY](docs/categories.en.md#sy) 8, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 21, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 2, [EV](docs/categories.en.md#ev) 75, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 10, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 12, [SY](docs/categories.en.md#sy) 8, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-04](daily/2026-12-04.en.md)
 - [2026-12-03](daily/2026-12-03.en.md)
 - [2026-12-02](daily/2026-12-02.en.md)
 - [2026-12-01](daily/2026-12-01.en.md)
@@ -41,12 +42,13 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-11-27](daily/2026-11-27.en.md)
 - [2026-11-26](daily/2026-11-26.en.md)
 - [2026-11-25](daily/2026-11-25.en.md)
-- [2026-11-24](daily/2026-11-24.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-04 | [CU](docs/categories.en.md#cu) | [Grounded Policy Learning for Computer Use Agents](papers/2026/12/2612.04357.en.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |
+| 2026-12-04 | [AT](docs/categories.en.md#at) | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](papers/2026/12/2612.02821.en.md) | [2612.02821](https://arxiv.org/abs/2612.02821) |
 | 2026-12-03 | [AF](docs/categories.en.md#af) | [Freehand: The Bitter Lesson Comes to Agent Harnesses](papers/2026/12/2612.02442.en.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |
 | 2026-12-03 | [EV](docs/categories.en.md#ev) | [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](papers/2026/12/2612.01881.en.md) | [2612.01881](https://arxiv.org/abs/2612.01881) |
 | 2026-12-02 | [EV](docs/categories.en.md#ev) | [What Compact MoE Models Reveal About Coding Harnesses](papers/2026/12/2611.38385.en.md) | [2611.38385](https://arxiv.org/abs/2611.38385) |
@@ -65,8 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-11-20 | [SY](docs/categories.en.md#sy) | [Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow](papers/2026/11/2611.23751.en.md) | [2611.23751](https://arxiv.org/abs/2611.23751) |
 | 2026-11-20 | [SS](docs/categories.en.md#ss) | [Truthgate: Checking Coding Agents Against a Record They Cannot Edit - Cheating, Deterrence and Disclosure on Impossible Tasks](papers/2026/11/2611.23335.en.md) | [2611.23335](https://arxiv.org/abs/2611.23335) |
 | 2026-11-19 | [SS](docs/categories.en.md#ss) | [SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway](papers/2026/11/2611.22971.en.md) | [2611.22971](https://arxiv.org/abs/2611.22971) |
-| 2026-11-18 | [EV](docs/categories.en.md#ev) | [HEAMS: Holistic Evaluation of Agent Memory Systems](papers/2026/11/2611.20144.en.md) | [2611.20144](https://arxiv.org/abs/2611.20144) |
-| 2026-11-18 | [TU](docs/categories.en.md#tu) | [Beyond Plain MCP: Do Decision Models and Code Mode Make Tool Use Cheaper and Faster?](papers/2026/11/2611.19123.en.md) | [2611.19123](https://arxiv.org/abs/2611.19123) |
 
 ### Monthly reports
 

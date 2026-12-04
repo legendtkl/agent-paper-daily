@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-04 | [CU](../docs/categories.md#cu) | [GPL：用反事实屏幕让 Computer Use Agent 真正看当前界面](2026/12/2612.04357.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |
+| 2026-12-04 | [AT](../docs/categories.md#at) | [DR Tulu 2：用可控模拟搜索环境训练深度研究 Agent](2026/12/2612.02821.md) | [2612.02821](https://arxiv.org/abs/2612.02821) |
 | 2026-12-03 | [AF](../docs/categories.md#af) | [让强模型自己决定：Freehand 的极简 Agent Harness](2026/12/2612.02442.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |
 | 2026-12-03 | [EV](../docs/categories.md#ev) | [事务与并发压力下，Agent 会不会悄悄写坏数据库](2026/12/2612.01881.md) | [2612.01881](https://arxiv.org/abs/2612.01881) |
 | 2026-12-02 | [EV](../docs/categories.md#ev) | [同一模型为何因 Harness 改变而修复不同 Issue](2026/12/2611.38385.md) | [2611.38385](https://arxiv.org/abs/2611.38385) |
