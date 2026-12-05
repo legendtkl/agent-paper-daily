@@ -7,6 +7,7 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-05 | [AT](../docs/categories.en.md#at) | [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](2026/12/2612.04874.en.md) | [2612.04874](https://arxiv.org/abs/2612.04874) |
 | 2026-12-04 | [CU](../docs/categories.en.md#cu) | [Grounded Policy Learning for Computer Use Agents](2026/12/2612.04357.en.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |
 | 2026-12-04 | [AT](../docs/categories.en.md#at) | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](2026/12/2612.02821.en.md) | [2612.02821](https://arxiv.org/abs/2612.02821) |
 | 2026-12-03 | [AF](../docs/categories.en.md#af) | [Freehand: The Bitter Lesson Comes to Agent Harnesses](2026/12/2612.02442.en.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |

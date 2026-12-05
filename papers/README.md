@@ -7,6 +7,7 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-05 | [AT](../docs/categories.md#at) | [TMin：用小规模自适应任务池研究终端 Agent 奖励作弊](2026/12/2612.04874.md) | [2612.04874](https://arxiv.org/abs/2612.04874) |
 | 2026-12-04 | [CU](../docs/categories.md#cu) | [GPL：用反事实屏幕让 Computer Use Agent 真正看当前界面](2026/12/2612.04357.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |
 | 2026-12-04 | [AT](../docs/categories.md#at) | [DR Tulu 2：用可控模拟搜索环境训练深度研究 Agent](2026/12/2612.02821.md) | [2612.02821](https://arxiv.org/abs/2612.02821) |
 | 2026-12-03 | [AF](../docs/categories.md#af) | [让强模型自己决定：Freehand 的极简 Agent Harness](2026/12/2612.02442.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |
