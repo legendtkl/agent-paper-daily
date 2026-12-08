@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-08 | [LT](../docs/categories.en.md#lt) | [S-Code：把已验证修复变成可共享 Skill](2026/12/2612.07455.en.md) | [2612.07455](https://arxiv.org/abs/2612.07455) |
+| 2026-12-08 | [EV](../docs/categories.en.md#ev) | [ReviewBench-M：测试全绿不等于改对了](2026/12/2612.07307.en.md) | [2612.07307](https://arxiv.org/abs/2612.07307) |
 | 2026-12-06 | [EA](../docs/categories.en.md#ea) | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](2026/12/2612.06252.en.md) | [2612.06252](https://arxiv.org/abs/2612.06252) |
 | 2026-12-05 | [AT](../docs/categories.en.md#at) | [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](2026/12/2612.04874.en.md) | [2612.04874](https://arxiv.org/abs/2612.04874) |
 | 2026-12-04 | [CU](../docs/categories.en.md#cu) | [Grounded Policy Learning for Computer Use Agents](2026/12/2612.04357.en.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |

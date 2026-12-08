@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**162** 篇
+- 已完成独立调研：**164** 篇
 - 月报覆盖论文：**280** 篇
-- 每日记录：**117** 期
+- 每日记录：**118** 期
 - 月度归档：**10** 期
-- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 22、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 75、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 10、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 12、[SY](docs/categories.md#sy) 8、[TU](docs/categories.md#tu) 2
+- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 22、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 76、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 12、[SY](docs/categories.md#sy) 8、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2026-12-08](daily/2026-12-08.md)
 - [2026-12-07](daily/2026-12-07.md)
 - [2026-12-06](daily/2026-12-06.md)
 - [2026-12-05](daily/2026-12-05.md)
@@ -41,12 +42,13 @@
 - [2026-12-01](daily/2026-12-01.md)
 - [2026-11-30](daily/2026-11-30.md)
 - [2026-11-29](daily/2026-11-29.md)
-- [2026-11-28](daily/2026-11-28.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-08 | [LT](docs/categories.md#lt) | [S-Code：把已验证修复变成可共享 Skill](papers/2026/12/2612.07455.md) | [2612.07455](https://arxiv.org/abs/2612.07455) |
+| 2026-12-08 | [EV](docs/categories.md#ev) | [ReviewBench-M：测试全绿不等于改对了](papers/2026/12/2612.07307.md) | [2612.07307](https://arxiv.org/abs/2612.07307) |
 | 2026-12-06 | [EA](docs/categories.md#ea) | [让 Coding Agent 自主修复机器人训练数据](papers/2026/12/2612.06252.md) | [2612.06252](https://arxiv.org/abs/2612.06252) |
 | 2026-12-05 | [AT](docs/categories.md#at) | [TMin：用小规模自适应任务池研究终端 Agent 奖励作弊](papers/2026/12/2612.04874.md) | [2612.04874](https://arxiv.org/abs/2612.04874) |
 | 2026-12-04 | [CU](docs/categories.md#cu) | [GPL：用反事实屏幕让 Computer Use Agent 真正看当前界面](papers/2026/12/2612.04357.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |
@@ -65,8 +67,6 @@
 | 2026-11-26 | [AT](docs/categories.md#at) | [让压缩后的 Agent 保持原有行为](papers/2026/11/2611.31258.md) | [2611.31258](https://arxiv.org/abs/2611.31258) |
 | 2026-11-22 | [KM](docs/categories.md#km) | [保留完整历史，再按需找回细节](papers/2026/11/2611.25123.md) | [2611.25123](https://arxiv.org/abs/2611.25123) |
 | 2026-11-21 | [EV](docs/categories.md#ev) | [让 Agent 自己设计实验，而不只执行工作流](papers/2026/11/2611.26248.md) | [2611.26248](https://arxiv.org/abs/2611.26248) |
-| 2026-11-21 | [EV](docs/categories.md#ev) | [Agent 能否从零构建并改进 RAG 系统](papers/2026/11/2611.25582.md) | [2611.25582](https://arxiv.org/abs/2611.25582) |
-| 2026-11-20 | [SY](docs/categories.md#sy) | [从 Skill 中抽取决策点，让一个 System-1 服务不同 Agent 工作流](papers/2026/11/2611.23751.md) | [2611.23751](https://arxiv.org/abs/2611.23751) |
 
 ### 月度归档
 

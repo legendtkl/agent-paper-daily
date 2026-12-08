@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-08 | [LT](../docs/categories.md#lt) | [S-Code：把已验证修复变成可共享 Skill](2026/12/2612.07455.md) | [2612.07455](https://arxiv.org/abs/2612.07455) |
+| 2026-12-08 | [EV](../docs/categories.md#ev) | [ReviewBench-M：测试全绿不等于改对了](2026/12/2612.07307.md) | [2612.07307](https://arxiv.org/abs/2612.07307) |
 | 2026-12-06 | [EA](../docs/categories.md#ea) | [让 Coding Agent 自主修复机器人训练数据](2026/12/2612.06252.md) | [2612.06252](https://arxiv.org/abs/2612.06252) |
 | 2026-12-05 | [AT](../docs/categories.md#at) | [TMin：用小规模自适应任务池研究终端 Agent 奖励作弊](2026/12/2612.04874.md) | [2612.04874](https://arxiv.org/abs/2612.04874) |
 | 2026-12-04 | [CU](../docs/categories.md#cu) | [GPL：用反事实屏幕让 Computer Use Agent 真正看当前界面](2026/12/2612.04357.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |
