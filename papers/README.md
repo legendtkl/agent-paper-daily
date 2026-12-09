@@ -7,6 +7,7 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-09 | [EV](../docs/categories.md#ev) | [Lab-Games：Agent 会做题，不等于发现了机制](2026/12/2612.09581.md) | [2612.09581](https://arxiv.org/abs/2612.09581) |
 | 2026-12-08 | [LT](../docs/categories.md#lt) | [S-Code：把已验证修复变成可共享 Skill](2026/12/2612.07455.md) | [2612.07455](https://arxiv.org/abs/2612.07455) |
 | 2026-12-08 | [EV](../docs/categories.md#ev) | [ReviewBench-M：测试全绿不等于改对了](2026/12/2612.07307.md) | [2612.07307](https://arxiv.org/abs/2612.07307) |
 | 2026-12-06 | [EA](../docs/categories.md#ea) | [让 Coding Agent 自主修复机器人训练数据](2026/12/2612.06252.md) | [2612.06252](https://arxiv.org/abs/2612.06252) |
