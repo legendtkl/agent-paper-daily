@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-10 | [EV](../docs/categories.md#ev) | [真实科研流程暴露 Agent 的科学推理瓶颈](2026/12/2612.13502.md) | [2612.13502](https://arxiv.org/abs/2612.13502) |
+| 2026-12-10 | [AT](../docs/categories.md#at) | [用可验证终态训练 Office Agent](2026/12/2612.13448.md) | [2612.13448](https://arxiv.org/abs/2612.13448) |
 | 2026-12-09 | [EV](../docs/categories.md#ev) | [Lab-Games：Agent 会做题，不等于发现了机制](2026/12/2612.09581.md) | [2612.09581](https://arxiv.org/abs/2612.09581) |
 | 2026-12-08 | [LT](../docs/categories.md#lt) | [S-Code：把已验证修复变成可共享 Skill](2026/12/2612.07455.md) | [2612.07455](https://arxiv.org/abs/2612.07455) |
 | 2026-12-08 | [EV](../docs/categories.md#ev) | [ReviewBench-M：测试全绿不等于改对了](2026/12/2612.07307.md) | [2612.07307](https://arxiv.org/abs/2612.07307) |
