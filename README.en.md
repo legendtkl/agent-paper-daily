@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **167**
+- Independent research notes: **169**
 - Papers covered by monthly reports: **280**
-- Daily updates: **120**
+- Daily updates: **121**
 - Monthly reports: **10**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 23, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 78, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 12, [SY](docs/categories.en.md#sy) 8, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 23, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 80, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 12, [SY](docs/categories.en.md#sy) 8, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-11](daily/2026-12-11.en.md)
 - [2026-12-10](daily/2026-12-10.en.md)
 - [2026-12-09](daily/2026-12-09.en.md)
 - [2026-12-08](daily/2026-12-08.en.md)
@@ -41,12 +42,13 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-04](daily/2026-12-04.en.md)
 - [2026-12-03](daily/2026-12-03.en.md)
 - [2026-12-02](daily/2026-12-02.en.md)
-- [2026-12-01](daily/2026-12-01.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-11 | [EV](docs/categories.en.md#ev) | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers/2026/12/2612.15352.en.md) | [2612.15352](https://arxiv.org/abs/2612.15352) |
+| 2026-12-11 | [EV](docs/categories.en.md#ev) | [Cooperation Bench: Tools Are Easy, People Are Hard](papers/2026/12/2612.15271.en.md) | [2612.15271](https://arxiv.org/abs/2612.15271) |
 | 2026-12-10 | [EV](docs/categories.en.md#ev) | [AI4Sci-Bench: End-To-End Science Tasks for AI Agents](papers/2026/12/2612.13502.en.md) | [2612.13502](https://arxiv.org/abs/2612.13502) |
 | 2026-12-10 | [AT](docs/categories.en.md#at) | [OfficeRL: Training Office-Editing Agents via Verified Task Synthesis](papers/2026/12/2612.13448.en.md) | [2612.13448](https://arxiv.org/abs/2612.13448) |
 | 2026-12-09 | [EV](docs/categories.en.md#ev) | [Lab-Games：Agent 会做题，不等于发现了机制](papers/2026/12/2612.09581.en.md) | [2612.09581](https://arxiv.org/abs/2612.09581) |
@@ -65,8 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-11-29 | [MA](docs/categories.en.md#ma) | [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction](papers/2026/11/2611.33893.en.md) | [2611.33893](https://arxiv.org/abs/2611.33893) |
 | 2026-11-28 | [EV](docs/categories.en.md#ev) | [REE: A Scientific Research Entrance Exam for AI Agents](papers/2026/11/2611.34646.en.md) | [2611.34646](https://arxiv.org/abs/2611.34646) |
 | 2026-11-27 | [EV](docs/categories.en.md#ev) | [EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams](papers/2026/11/2611.34400.en.md) | [2611.34400](https://arxiv.org/abs/2611.34400) |
-| 2026-11-27 | [EV](docs/categories.en.md#ev) | [What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench](papers/2026/11/2611.33943.en.md) | [2611.33943](https://arxiv.org/abs/2611.33943) |
-| 2026-11-26 | [EV](docs/categories.en.md#ev) | [SecondChance: Benchmarking Reliable Error Recovery in AI Agents](papers/2026/11/2611.31586.en.md) | [2611.31586](https://arxiv.org/abs/2611.31586) |
 
 ### Monthly reports
 

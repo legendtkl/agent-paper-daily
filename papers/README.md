@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-11 | [EV](../docs/categories.md#ev) | [连续十天检验机器人 Agent 的自我改进](2026/12/2612.15352.md) | [2612.15352](https://arxiv.org/abs/2612.15352) |
+| 2026-12-11 | [EV](../docs/categories.md#ev) | [工具全对仍会失败：评测 Agent 的职场协作能力](2026/12/2612.15271.md) | [2612.15271](https://arxiv.org/abs/2612.15271) |
 | 2026-12-10 | [EV](../docs/categories.md#ev) | [真实科研流程暴露 Agent 的科学推理瓶颈](2026/12/2612.13502.md) | [2612.13502](https://arxiv.org/abs/2612.13502) |
 | 2026-12-10 | [AT](../docs/categories.md#at) | [用可验证终态训练 Office Agent](2026/12/2612.13448.md) | [2612.13448](https://arxiv.org/abs/2612.13448) |
 | 2026-12-09 | [EV](../docs/categories.md#ev) | [Lab-Games：Agent 会做题，不等于发现了机制](2026/12/2612.09581.md) | [2612.09581](https://arxiv.org/abs/2612.09581) |
