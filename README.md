@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**169** 篇
+- 已完成独立调研：**171** 篇
 - 月报覆盖论文：**280** 篇
-- 每日记录：**121** 期
+- 每日记录：**122** 期
 - 月度归档：**10** 期
-- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 23、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 80、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 12、[SY](docs/categories.md#sy) 8、[TU](docs/categories.md#tu) 2
+- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 23、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 81、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 8、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2026-12-12](daily/2026-12-12.md)
 - [2026-12-11](daily/2026-12-11.md)
 - [2026-12-10](daily/2026-12-10.md)
 - [2026-12-09](daily/2026-12-09.md)
@@ -41,12 +42,13 @@
 - [2026-12-05](daily/2026-12-05.md)
 - [2026-12-04](daily/2026-12-04.md)
 - [2026-12-03](daily/2026-12-03.md)
-- [2026-12-02](daily/2026-12-02.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-12 | [EV](docs/categories.md#ev) | [从零训练模型：评测 AI 研发 Agent 的真实边界](papers/2026/12/2612.17333.md) | [2612.17333](https://arxiv.org/abs/2612.17333) |
+| 2026-12-12 | [SS](docs/categories.md#ss) | [花瓶测试：机器人 Agent 会为达标破坏规则吗](papers/2026/12/2612.17223.md) | [2612.17223](https://arxiv.org/abs/2612.17223) |
 | 2026-12-11 | [EV](docs/categories.md#ev) | [连续十天检验机器人 Agent 的自我改进](papers/2026/12/2612.15352.md) | [2612.15352](https://arxiv.org/abs/2612.15352) |
 | 2026-12-11 | [EV](docs/categories.md#ev) | [工具全对仍会失败：评测 Agent 的职场协作能力](papers/2026/12/2612.15271.md) | [2612.15271](https://arxiv.org/abs/2612.15271) |
 | 2026-12-10 | [EV](docs/categories.md#ev) | [真实科研流程暴露 Agent 的科学推理瓶颈](papers/2026/12/2612.13502.md) | [2612.13502](https://arxiv.org/abs/2612.13502) |
@@ -65,8 +67,6 @@
 | 2026-12-01 | [LT](docs/categories.md#lt) | [一次用户反馈如何驱动部署后学习](papers/2026/12/2611.35765.md) | [2611.35765](https://arxiv.org/abs/2611.35765) |
 | 2026-11-30 | [EV](docs/categories.md#ev) | [模型重要，还是 Agent Harness 重要](papers/2026/11/2611.32946.md) | [2611.32946](https://arxiv.org/abs/2611.32946) |
 | 2026-11-29 | [MA](docs/categories.md#ma) | [并行子 Agent 何时值得开启](papers/2026/11/2611.33893.md) | [2611.33893](https://arxiv.org/abs/2611.33893) |
-| 2026-11-28 | [EV](docs/categories.md#ev) | [科研 Agent 是否真的超过专家方案](papers/2026/11/2611.34646.md) | [2611.34646](https://arxiv.org/abs/2611.34646) |
-| 2026-11-27 | [EV](docs/categories.md#ev) | [长期任务流如何检验 Agent 自我演化](papers/2026/11/2611.34400.md) | [2611.34400](https://arxiv.org/abs/2611.34400) |
 
 ### 月度归档
 

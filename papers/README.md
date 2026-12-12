@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-12 | [EV](../docs/categories.md#ev) | [从零训练模型：评测 AI 研发 Agent 的真实边界](2026/12/2612.17333.md) | [2612.17333](https://arxiv.org/abs/2612.17333) |
+| 2026-12-12 | [SS](../docs/categories.md#ss) | [花瓶测试：机器人 Agent 会为达标破坏规则吗](2026/12/2612.17223.md) | [2612.17223](https://arxiv.org/abs/2612.17223) |
 | 2026-12-11 | [EV](../docs/categories.md#ev) | [连续十天检验机器人 Agent 的自我改进](2026/12/2612.15352.md) | [2612.15352](https://arxiv.org/abs/2612.15352) |
 | 2026-12-11 | [EV](../docs/categories.md#ev) | [工具全对仍会失败：评测 Agent 的职场协作能力](2026/12/2612.15271.md) | [2612.15271](https://arxiv.org/abs/2612.15271) |
 | 2026-12-10 | [EV](../docs/categories.md#ev) | [真实科研流程暴露 Agent 的科学推理瓶颈](2026/12/2612.13502.md) | [2612.13502](https://arxiv.org/abs/2612.13502) |
