@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **171**
+- Independent research notes: **172**
 - Papers covered by monthly reports: **280**
-- Daily updates: **122**
+- Daily updates: **123**
 - Monthly reports: **10**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 23, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 81, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 8, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 23, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 82, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 8, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-13](daily/2026-12-13.en.md)
 - [2026-12-12](daily/2026-12-12.en.md)
 - [2026-12-11](daily/2026-12-11.en.md)
 - [2026-12-10](daily/2026-12-10.en.md)
@@ -41,12 +42,12 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-06](daily/2026-12-06.en.md)
 - [2026-12-05](daily/2026-12-05.en.md)
 - [2026-12-04](daily/2026-12-04.en.md)
-- [2026-12-03](daily/2026-12-03.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-13 | [EV](docs/categories.en.md#ev) | [EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents](papers/2026/12/2612.16826.en.md) | [2612.16826](https://arxiv.org/abs/2612.16826) |
 | 2026-12-12 | [EV](docs/categories.en.md#ev) | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](papers/2026/12/2612.17333.en.md) | [2612.17333](https://arxiv.org/abs/2612.17333) |
 | 2026-12-12 | [SS](docs/categories.en.md#ss) | [The Vase Test: When Honest Work Fails the Check in Robot-Use Agents](papers/2026/12/2612.17223.en.md) | [2612.17223](https://arxiv.org/abs/2612.17223) |
 | 2026-12-11 | [EV](docs/categories.en.md#ev) | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](papers/2026/12/2612.15352.en.md) | [2612.15352](https://arxiv.org/abs/2612.15352) |
@@ -66,7 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-12-01 | [EV](docs/categories.en.md#ev) | [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](papers/2026/12/2611.37957.en.md) | [2611.37957](https://arxiv.org/abs/2611.37957) |
 | 2026-12-01 | [LT](docs/categories.en.md#lt) | [Agent Learning from Single-Feedback Deployment Experience](papers/2026/12/2611.35765.en.md) | [2611.35765](https://arxiv.org/abs/2611.35765) |
 | 2026-11-30 | [EV](docs/categories.en.md#ev) | [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](papers/2026/11/2611.32946.en.md) | [2611.32946](https://arxiv.org/abs/2611.32946) |
-| 2026-11-29 | [MA](docs/categories.en.md#ma) | [When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction](papers/2026/11/2611.33893.en.md) | [2611.33893](https://arxiv.org/abs/2611.33893) |
 
 ### Monthly reports
 

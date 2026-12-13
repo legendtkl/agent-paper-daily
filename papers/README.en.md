@@ -7,6 +7,7 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-13 | [EV](../docs/categories.en.md#ev) | [EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents](2026/12/2612.16826.en.md) | [2612.16826](https://arxiv.org/abs/2612.16826) |
 | 2026-12-12 | [EV](../docs/categories.en.md#ev) | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](2026/12/2612.17333.en.md) | [2612.17333](https://arxiv.org/abs/2612.17333) |
 | 2026-12-12 | [SS](../docs/categories.en.md#ss) | [The Vase Test: When Honest Work Fails the Check in Robot-Use Agents](2026/12/2612.17223.en.md) | [2612.17223](https://arxiv.org/abs/2612.17223) |
 | 2026-12-11 | [EV](../docs/categories.en.md#ev) | [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](2026/12/2612.15352.en.md) | [2612.15352](https://arxiv.org/abs/2612.15352) |
