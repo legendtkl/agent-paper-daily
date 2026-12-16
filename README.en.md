@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **174**
+- Independent research notes: **176**
 - Papers covered by monthly reports: **280**
-- Daily updates: **125**
+- Daily updates: **126**
 - Monthly reports: **10**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 23, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 83, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 9, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 23, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 85, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 9, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-16](daily/2026-12-16.en.md)
 - [2026-12-15](daily/2026-12-15.en.md)
 - [2026-12-14](daily/2026-12-14.en.md)
 - [2026-12-13](daily/2026-12-13.en.md)
@@ -41,12 +42,13 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-09](daily/2026-12-09.en.md)
 - [2026-12-08](daily/2026-12-08.en.md)
 - [2026-12-07](daily/2026-12-07.en.md)
-- [2026-12-06](daily/2026-12-06.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-16 | [EV](docs/categories.en.md#ev) | [SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks](papers/2026/12/2612.20146.en.md) | [2612.20146](https://arxiv.org/abs/2612.20146) |
+| 2026-12-16 | [EV](docs/categories.en.md#ev) | [CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](papers/2026/12/2612.19067.en.md) | [2612.19067](https://arxiv.org/abs/2612.19067) |
 | 2026-12-15 | [EV](docs/categories.en.md#ev) | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](papers/2026/12/2612.18501.en.md) | [2612.18501](https://arxiv.org/abs/2612.18501) |
 | 2026-12-15 | [SY](docs/categories.en.md#sy) | [ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents](papers/2026/12/2612.17637.en.md) | [2612.17637](https://arxiv.org/abs/2612.17637) |
 | 2026-12-13 | [EV](docs/categories.en.md#ev) | [EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents](papers/2026/12/2612.16826.en.md) | [2612.16826](https://arxiv.org/abs/2612.16826) |
@@ -65,8 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-12-04 | [AT](docs/categories.en.md#at) | [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](papers/2026/12/2612.02821.en.md) | [2612.02821](https://arxiv.org/abs/2612.02821) |
 | 2026-12-03 | [AF](docs/categories.en.md#af) | [Freehand: The Bitter Lesson Comes to Agent Harnesses](papers/2026/12/2612.02442.en.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |
 | 2026-12-03 | [EV](docs/categories.en.md#ev) | [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](papers/2026/12/2612.01881.en.md) | [2612.01881](https://arxiv.org/abs/2612.01881) |
-| 2026-12-02 | [EV](docs/categories.en.md#ev) | [What Compact MoE Models Reveal About Coding Harnesses](papers/2026/12/2611.38385.en.md) | [2611.38385](https://arxiv.org/abs/2611.38385) |
-| 2026-12-01 | [EV](docs/categories.en.md#ev) | [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](papers/2026/12/2611.37957.en.md) | [2611.37957](https://arxiv.org/abs/2611.37957) |
 
 ### Monthly reports
 

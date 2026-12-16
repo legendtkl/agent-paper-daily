@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-16 | [EV](../docs/categories.md#ev) | [SWE-SessionSift：从真实开发会话构造 Agent 任务](2026/12/2612.20146.md) | [2612.20146](https://arxiv.org/abs/2612.20146) |
+| 2026-12-16 | [EV](../docs/categories.md#ev) | [CloudGym：共享云基础设施中的 Agent 协调评测](2026/12/2612.19067.md) | [2612.19067](https://arxiv.org/abs/2612.19067) |
 | 2026-12-15 | [EV](../docs/categories.md#ev) | [OpenPhysics-Bench：开放物理问题上的自主科研评测](2026/12/2612.18501.md) | [2612.18501](https://arxiv.org/abs/2612.18501) |
 | 2026-12-15 | [SY](../docs/categories.md#sy) | [ToolVisor：真实工具的安全推测执行](2026/12/2612.17637.md) | [2612.17637](https://arxiv.org/abs/2612.17637) |
 | 2026-12-13 | [EV](../docs/categories.md#ev) | [EvidenceQuest：把 Web Agent 评测从活网页面冻结成可复现实验](2026/12/2612.16826.md) | [2612.16826](https://arxiv.org/abs/2612.16826) |
