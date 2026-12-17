@@ -7,6 +7,7 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-17 | [EV](../docs/categories.en.md#ev) | [SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents](2026/12/2612.23840.en.md) | [2612.23840](https://arxiv.org/abs/2612.23840) |
 | 2026-12-16 | [EV](../docs/categories.en.md#ev) | [SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks](2026/12/2612.20146.en.md) | [2612.20146](https://arxiv.org/abs/2612.20146) |
 | 2026-12-16 | [EV](../docs/categories.en.md#ev) | [CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](2026/12/2612.19067.en.md) | [2612.19067](https://arxiv.org/abs/2612.19067) |
 | 2026-12-15 | [EV](../docs/categories.en.md#ev) | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](2026/12/2612.18501.en.md) | [2612.18501](https://arxiv.org/abs/2612.18501) |
