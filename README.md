@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**177** 篇
+- 已完成独立调研：**178** 篇
 - 月报覆盖论文：**280** 篇
-- 每日记录：**127** 期
+- 每日记录：**128** 期
 - 月度归档：**10** 期
-- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 23、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 86、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 9、[TU](docs/categories.md#tu) 2
+- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 24、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 86、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 5、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 9、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2026-12-18](daily/2026-12-18.md)
 - [2026-12-17](daily/2026-12-17.md)
 - [2026-12-16](daily/2026-12-16.md)
 - [2026-12-15](daily/2026-12-15.md)
@@ -41,12 +42,12 @@
 - [2026-12-11](daily/2026-12-11.md)
 - [2026-12-10](daily/2026-12-10.md)
 - [2026-12-09](daily/2026-12-09.md)
-- [2026-12-08](daily/2026-12-08.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-18 | [AT](docs/categories.md#at) | [MolmoWeb2：完整开放的视觉 Web Agent 训练配方](papers/2026/12/2612.27067.md) | [2612.27067](https://arxiv.org/abs/2612.27067) |
 | 2026-12-17 | [EV](docs/categories.md#ev) | [SWE-sweep-GUI：让 Coding Agent 自主设计桌面测试](papers/2026/12/2612.23840.md) | [2612.23840](https://arxiv.org/abs/2612.23840) |
 | 2026-12-16 | [EV](docs/categories.md#ev) | [SWE-SessionSift：从真实开发会话构造 Agent 任务](papers/2026/12/2612.20146.md) | [2612.20146](https://arxiv.org/abs/2612.20146) |
 | 2026-12-16 | [EV](docs/categories.md#ev) | [CloudGym：共享云基础设施中的 Agent 协调评测](papers/2026/12/2612.19067.md) | [2612.19067](https://arxiv.org/abs/2612.19067) |
@@ -66,7 +67,6 @@
 | 2026-12-05 | [AT](docs/categories.md#at) | [TMin：用小规模自适应任务池研究终端 Agent 奖励作弊](papers/2026/12/2612.04874.md) | [2612.04874](https://arxiv.org/abs/2612.04874) |
 | 2026-12-04 | [CU](docs/categories.md#cu) | [GPL：用反事实屏幕让 Computer Use Agent 真正看当前界面](papers/2026/12/2612.04357.md) | [2612.04357](https://arxiv.org/abs/2612.04357) |
 | 2026-12-04 | [AT](docs/categories.md#at) | [DR Tulu 2：用可控模拟搜索环境训练深度研究 Agent](papers/2026/12/2612.02821.md) | [2612.02821](https://arxiv.org/abs/2612.02821) |
-| 2026-12-03 | [AF](docs/categories.md#af) | [让强模型自己决定：Freehand 的极简 Agent Harness](papers/2026/12/2612.02442.md) | [2612.02442](https://arxiv.org/abs/2612.02442) |
 
 ### 月度归档
 

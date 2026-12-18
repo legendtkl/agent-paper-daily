@@ -5,6 +5,7 @@ English | [中文](README.md)
 Each page records selected papers, watch-list candidates, capacity use, and evidence gaps for one run. Historical backfills are labeled explicitly.
 
 <!-- BEGIN AUTO:DAILY -->
+- [2026-12-18](2026-12-18.en.md)
 - [2026-12-17](2026-12-17.en.md)
 - [2026-12-16](2026-12-16.en.md)
 - [2026-12-15](2026-12-15.en.md)
