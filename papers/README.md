@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-19 | [EV](../docs/categories.md#ev) | [TwinEnv-Bench：单变量环境变化让 Agent 成功率减半](2026/12/2612.28863.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
+| 2026-12-19 | [EV](../docs/categories.md#ev) | [Agent Arena：用真实工作流随机对照评测 Agent](2026/12/2612.27331.md) | [2612.27331](https://arxiv.org/abs/2612.27331) |
 | 2026-12-18 | [AT](../docs/categories.md#at) | [MolmoWeb2：完整开放的视觉 Web Agent 训练配方](2026/12/2612.27067.md) | [2612.27067](https://arxiv.org/abs/2612.27067) |
 | 2026-12-17 | [EV](../docs/categories.md#ev) | [SWE-sweep-GUI：让 Coding Agent 自主设计桌面测试](2026/12/2612.23840.md) | [2612.23840](https://arxiv.org/abs/2612.23840) |
 | 2026-12-16 | [EV](../docs/categories.md#ev) | [SWE-SessionSift：从真实开发会话构造 Agent 任务](2026/12/2612.20146.md) | [2612.20146](https://arxiv.org/abs/2612.20146) |

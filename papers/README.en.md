@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-19 | [EV](../docs/categories.en.md#ev) | [TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents](2026/12/2612.28863.en.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
+| 2026-12-19 | [EV](../docs/categories.en.md#ev) | [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](2026/12/2612.27331.en.md) | [2612.27331](https://arxiv.org/abs/2612.27331) |
 | 2026-12-18 | [AT](../docs/categories.en.md#at) | [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](2026/12/2612.27067.en.md) | [2612.27067](https://arxiv.org/abs/2612.27067) |
 | 2026-12-17 | [EV](../docs/categories.en.md#ev) | [SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents](2026/12/2612.23840.en.md) | [2612.23840](https://arxiv.org/abs/2612.23840) |
 | 2026-12-16 | [EV](../docs/categories.en.md#ev) | [SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks](2026/12/2612.20146.en.md) | [2612.20146](https://arxiv.org/abs/2612.20146) |
