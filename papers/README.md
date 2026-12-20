@@ -7,6 +7,7 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-20 | [SE](../docs/categories.md#se) | [Agent Harness 的自诱导活锁：上下文压缩如何制造无进展循环](2026/12/2612.29384.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
 | 2026-12-19 | [EV](../docs/categories.md#ev) | [TwinEnv-Bench：单变量环境变化让 Agent 成功率减半](2026/12/2612.28863.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
 | 2026-12-19 | [EV](../docs/categories.md#ev) | [Agent Arena：用真实工作流随机对照评测 Agent](2026/12/2612.27331.md) | [2612.27331](https://arxiv.org/abs/2612.27331) |
 | 2026-12-18 | [AT](../docs/categories.md#at) | [MolmoWeb2：完整开放的视觉 Web Agent 训练配方](2026/12/2612.27067.md) | [2612.27067](https://arxiv.org/abs/2612.27067) |

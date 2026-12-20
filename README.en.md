@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **180**
+- Independent research notes: **181**
 - Papers covered by monthly reports: **280**
-- Daily updates: **129**
+- Daily updates: **130**
 - Monthly reports: **10**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 24, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 88, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 5, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 9, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 24, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 88, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 6, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 9, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-20](daily/2026-12-20.en.md)
 - [2026-12-19](daily/2026-12-19.en.md)
 - [2026-12-18](daily/2026-12-18.en.md)
 - [2026-12-17](daily/2026-12-17.en.md)
@@ -41,12 +42,12 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-13](daily/2026-12-13.en.md)
 - [2026-12-12](daily/2026-12-12.en.md)
 - [2026-12-11](daily/2026-12-11.en.md)
-- [2026-12-10](daily/2026-12-10.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-20 | [SE](docs/categories.en.md#se) | [Self-Induced Livelock in LLM Agent Harnesses](papers/2026/12/2612.29384.en.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
 | 2026-12-19 | [EV](docs/categories.en.md#ev) | [TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents](papers/2026/12/2612.28863.en.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
 | 2026-12-19 | [EV](docs/categories.en.md#ev) | [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](papers/2026/12/2612.27331.en.md) | [2612.27331](https://arxiv.org/abs/2612.27331) |
 | 2026-12-18 | [AT](docs/categories.en.md#at) | [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](papers/2026/12/2612.27067.en.md) | [2612.27067](https://arxiv.org/abs/2612.27067) |
@@ -66,7 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-12-08 | [LT](docs/categories.en.md#lt) | [S-Code：把已验证修复变成可共享 Skill](papers/2026/12/2612.07455.en.md) | [2612.07455](https://arxiv.org/abs/2612.07455) |
 | 2026-12-08 | [EV](docs/categories.en.md#ev) | [ReviewBench-M：测试全绿不等于改对了](papers/2026/12/2612.07307.en.md) | [2612.07307](https://arxiv.org/abs/2612.07307) |
 | 2026-12-06 | [EA](docs/categories.en.md#ea) | [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](papers/2026/12/2612.06252.en.md) | [2612.06252](https://arxiv.org/abs/2612.06252) |
-| 2026-12-05 | [AT](docs/categories.en.md#at) | [TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute](papers/2026/12/2612.04874.en.md) | [2612.04874](https://arxiv.org/abs/2612.04874) |
 
 ### Monthly reports
 
