@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**181** 篇
+- 已完成独立调研：**182** 篇
 - 月报覆盖论文：**280** 篇
-- 每日记录：**130** 期
+- 每日记录：**131** 期
 - 月度归档：**10** 期
-- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 24、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 88、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 6、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 9、[TU](docs/categories.md#tu) 2
+- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 24、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 89、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 6、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 9、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2026-12-21](daily/2026-12-21.md)
 - [2026-12-20](daily/2026-12-20.md)
 - [2026-12-19](daily/2026-12-19.md)
 - [2026-12-18](daily/2026-12-18.md)
@@ -41,12 +42,12 @@
 - [2026-12-14](daily/2026-12-14.md)
 - [2026-12-13](daily/2026-12-13.md)
 - [2026-12-12](daily/2026-12-12.md)
-- [2026-12-11](daily/2026-12-11.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-21 | [EV](docs/categories.md#ev) | [长程 Agent 评测的可组合运行时与断点恢复](papers/2026/12/2612.28044.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
 | 2026-12-20 | [SE](docs/categories.md#se) | [Agent Harness 的自诱导活锁：上下文压缩如何制造无进展循环](papers/2026/12/2612.29384.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
 | 2026-12-19 | [EV](docs/categories.md#ev) | [TwinEnv-Bench：单变量环境变化让 Agent 成功率减半](papers/2026/12/2612.28863.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
 | 2026-12-19 | [EV](docs/categories.md#ev) | [Agent Arena：用真实工作流随机对照评测 Agent](papers/2026/12/2612.27331.md) | [2612.27331](https://arxiv.org/abs/2612.27331) |
@@ -66,7 +67,6 @@
 | 2026-12-09 | [EV](docs/categories.md#ev) | [Lab-Games：Agent 会做题，不等于发现了机制](papers/2026/12/2612.09581.md) | [2612.09581](https://arxiv.org/abs/2612.09581) |
 | 2026-12-08 | [LT](docs/categories.md#lt) | [S-Code：把已验证修复变成可共享 Skill](papers/2026/12/2612.07455.md) | [2612.07455](https://arxiv.org/abs/2612.07455) |
 | 2026-12-08 | [EV](docs/categories.md#ev) | [ReviewBench-M：测试全绿不等于改对了](papers/2026/12/2612.07307.md) | [2612.07307](https://arxiv.org/abs/2612.07307) |
-| 2026-12-06 | [EA](docs/categories.md#ea) | [让 Coding Agent 自主修复机器人训练数据](papers/2026/12/2612.06252.md) | [2612.06252](https://arxiv.org/abs/2612.06252) |
 
 ### 月度归档
 
