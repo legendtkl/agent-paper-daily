@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-22 | [EV](../docs/categories.en.md#ev) | [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](2026/12/2612.31191.en.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
+| 2026-12-22 | [SY](../docs/categories.en.md#sy) | [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](2026/12/2612.29645.en.md) | [2612.29645](https://arxiv.org/abs/2612.29645) |
 | 2026-12-21 | [EV](../docs/categories.en.md#ev) | [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](2026/12/2612.28044.en.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
 | 2026-12-20 | [SE](../docs/categories.en.md#se) | [Self-Induced Livelock in LLM Agent Harnesses](2026/12/2612.29384.en.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
 | 2026-12-19 | [EV](../docs/categories.en.md#ev) | [TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents](2026/12/2612.28863.en.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |

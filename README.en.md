@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **182**
+- Independent research notes: **184**
 - Papers covered by monthly reports: **280**
-- Daily updates: **131**
+- Daily updates: **132**
 - Monthly reports: **10**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 24, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 89, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 6, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 9, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 4, [AT](docs/categories.en.md#at) 24, [CU](docs/categories.en.md#cu) 4, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 90, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 6, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-22](daily/2026-12-22.en.md)
 - [2026-12-21](daily/2026-12-21.en.md)
 - [2026-12-20](daily/2026-12-20.en.md)
 - [2026-12-19](daily/2026-12-19.en.md)
@@ -41,12 +42,13 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-15](daily/2026-12-15.en.md)
 - [2026-12-14](daily/2026-12-14.en.md)
 - [2026-12-13](daily/2026-12-13.en.md)
-- [2026-12-12](daily/2026-12-12.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-22 | [EV](docs/categories.en.md#ev) | [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](papers/2026/12/2612.31191.en.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
+| 2026-12-22 | [SY](docs/categories.en.md#sy) | [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](papers/2026/12/2612.29645.en.md) | [2612.29645](https://arxiv.org/abs/2612.29645) |
 | 2026-12-21 | [EV](docs/categories.en.md#ev) | [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](papers/2026/12/2612.28044.en.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
 | 2026-12-20 | [SE](docs/categories.en.md#se) | [Self-Induced Livelock in LLM Agent Harnesses](papers/2026/12/2612.29384.en.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
 | 2026-12-19 | [EV](docs/categories.en.md#ev) | [TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents](papers/2026/12/2612.28863.en.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
@@ -65,8 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-12-10 | [EV](docs/categories.en.md#ev) | [AI4Sci-Bench: End-To-End Science Tasks for AI Agents](papers/2026/12/2612.13502.en.md) | [2612.13502](https://arxiv.org/abs/2612.13502) |
 | 2026-12-10 | [AT](docs/categories.en.md#at) | [OfficeRL: Training Office-Editing Agents via Verified Task Synthesis](papers/2026/12/2612.13448.en.md) | [2612.13448](https://arxiv.org/abs/2612.13448) |
 | 2026-12-09 | [EV](docs/categories.en.md#ev) | [Lab-Games：Agent 会做题，不等于发现了机制](papers/2026/12/2612.09581.en.md) | [2612.09581](https://arxiv.org/abs/2612.09581) |
-| 2026-12-08 | [LT](docs/categories.en.md#lt) | [S-Code：把已验证修复变成可共享 Skill](papers/2026/12/2612.07455.en.md) | [2612.07455](https://arxiv.org/abs/2612.07455) |
-| 2026-12-08 | [EV](docs/categories.en.md#ev) | [ReviewBench-M：测试全绿不等于改对了](papers/2026/12/2612.07307.en.md) | [2612.07307](https://arxiv.org/abs/2612.07307) |
 
 ### Monthly reports
 

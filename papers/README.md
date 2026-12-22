@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-22 | [EV](../docs/categories.md#ev) | [从论文复现实验生成可验证长程 Agent 任务](2026/12/2612.31191.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
+| 2026-12-22 | [SY](../docs/categories.md#sy) | [把计算机 Agent 的提议与生效权限分开](2026/12/2612.29645.md) | [2612.29645](https://arxiv.org/abs/2612.29645) |
 | 2026-12-21 | [EV](../docs/categories.md#ev) | [长程 Agent 评测的可组合运行时与断点恢复](2026/12/2612.28044.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
 | 2026-12-20 | [SE](../docs/categories.md#se) | [Agent Harness 的自诱导活锁：上下文压缩如何制造无进展循环](2026/12/2612.29384.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
 | 2026-12-19 | [EV](../docs/categories.md#ev) | [TwinEnv-Bench：单变量环境变化让 Agent 成功率减半](2026/12/2612.28863.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
