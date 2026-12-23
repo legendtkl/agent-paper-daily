@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-23 | [SE](../docs/categories.md#se) | [ProcPilot：在运行时修复 Coding Agent 的过程缺陷](2026/12/2612.32257.md) | [2612.32257](https://arxiv.org/abs/2612.32257) |
+| 2026-12-23 | [AT](../docs/categories.md#at) | [Skill2Env：把 Agent Skill 编译成可执行训练环境](2026/12/2612.31936.md) | [2612.31936](https://arxiv.org/abs/2612.31936) |
 | 2026-12-22 | [EV](../docs/categories.md#ev) | [从论文复现实验生成可验证长程 Agent 任务](2026/12/2612.31191.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
 | 2026-12-22 | [SY](../docs/categories.md#sy) | [把计算机 Agent 的提议与生效权限分开](2026/12/2612.29645.md) | [2612.29645](https://arxiv.org/abs/2612.29645) |
 | 2026-12-21 | [EV](../docs/categories.md#ev) | [长程 Agent 评测的可组合运行时与断点恢复](2026/12/2612.28044.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |

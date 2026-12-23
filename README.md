@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**184** 篇
+- 已完成独立调研：**186** 篇
 - 月报覆盖论文：**280** 篇
-- 每日记录：**132** 期
+- 每日记录：**133** 期
 - 月度归档：**10** 期
-- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 24、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 90、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 6、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 10、[TU](docs/categories.md#tu) 2
+- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 25、[CU](docs/categories.md#cu) 4、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 90、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 7、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 10、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2026-12-23](daily/2026-12-23.md)
 - [2026-12-22](daily/2026-12-22.md)
 - [2026-12-21](daily/2026-12-21.md)
 - [2026-12-20](daily/2026-12-20.md)
@@ -41,12 +42,13 @@
 - [2026-12-16](daily/2026-12-16.md)
 - [2026-12-15](daily/2026-12-15.md)
 - [2026-12-14](daily/2026-12-14.md)
-- [2026-12-13](daily/2026-12-13.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-23 | [SE](docs/categories.md#se) | [ProcPilot：在运行时修复 Coding Agent 的过程缺陷](papers/2026/12/2612.32257.md) | [2612.32257](https://arxiv.org/abs/2612.32257) |
+| 2026-12-23 | [AT](docs/categories.md#at) | [Skill2Env：把 Agent Skill 编译成可执行训练环境](papers/2026/12/2612.31936.md) | [2612.31936](https://arxiv.org/abs/2612.31936) |
 | 2026-12-22 | [EV](docs/categories.md#ev) | [从论文复现实验生成可验证长程 Agent 任务](papers/2026/12/2612.31191.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
 | 2026-12-22 | [SY](docs/categories.md#sy) | [把计算机 Agent 的提议与生效权限分开](papers/2026/12/2612.29645.md) | [2612.29645](https://arxiv.org/abs/2612.29645) |
 | 2026-12-21 | [EV](docs/categories.md#ev) | [长程 Agent 评测的可组合运行时与断点恢复](papers/2026/12/2612.28044.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
@@ -65,8 +67,6 @@
 | 2026-12-11 | [EV](docs/categories.md#ev) | [连续十天检验机器人 Agent 的自我改进](papers/2026/12/2612.15352.md) | [2612.15352](https://arxiv.org/abs/2612.15352) |
 | 2026-12-11 | [EV](docs/categories.md#ev) | [工具全对仍会失败：评测 Agent 的职场协作能力](papers/2026/12/2612.15271.md) | [2612.15271](https://arxiv.org/abs/2612.15271) |
 | 2026-12-10 | [EV](docs/categories.md#ev) | [真实科研流程暴露 Agent 的科学推理瓶颈](papers/2026/12/2612.13502.md) | [2612.13502](https://arxiv.org/abs/2612.13502) |
-| 2026-12-10 | [AT](docs/categories.md#at) | [用可验证终态训练 Office Agent](papers/2026/12/2612.13448.md) | [2612.13448](https://arxiv.org/abs/2612.13448) |
-| 2026-12-09 | [EV](docs/categories.md#ev) | [Lab-Games：Agent 会做题，不等于发现了机制](papers/2026/12/2612.09581.md) | [2612.09581](https://arxiv.org/abs/2612.09581) |
 
 ### 月度归档
 

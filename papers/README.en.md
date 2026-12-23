@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-23 | [SE](../docs/categories.en.md#se) | [Runtime Intervention for Reliable Coding Agents](2026/12/2612.32257.en.md) | [2612.32257](https://arxiv.org/abs/2612.32257) |
+| 2026-12-23 | [AT](../docs/categories.en.md#at) | [Skill2Env: Reinforcing Agents with Collective Skills](2026/12/2612.31936.en.md) | [2612.31936](https://arxiv.org/abs/2612.31936) |
 | 2026-12-22 | [EV](../docs/categories.en.md#ev) | [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](2026/12/2612.31191.en.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
 | 2026-12-22 | [SY](../docs/categories.en.md#sy) | [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](2026/12/2612.29645.en.md) | [2612.29645](https://arxiv.org/abs/2612.29645) |
 | 2026-12-21 | [EV](../docs/categories.en.md#ev) | [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](2026/12/2612.28044.en.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
