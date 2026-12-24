@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-24 | [EV](../docs/categories.en.md#ev) | [How Much of Agent-Benchmark Progress Is Certifiable?](2026/12/2612.36344.en.md) | [2612.36344](https://arxiv.org/abs/2612.36344) |
+| 2026-12-24 | [CU](../docs/categories.en.md#cu) | [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](2026/12/2612.35593.en.md) | [2612.35593](https://arxiv.org/abs/2612.35593) |
 | 2026-12-23 | [SE](../docs/categories.en.md#se) | [Runtime Intervention for Reliable Coding Agents](2026/12/2612.32257.en.md) | [2612.32257](https://arxiv.org/abs/2612.32257) |
 | 2026-12-23 | [AT](../docs/categories.en.md#at) | [Skill2Env: Reinforcing Agents with Collective Skills](2026/12/2612.31936.en.md) | [2612.31936](https://arxiv.org/abs/2612.31936) |
 | 2026-12-22 | [EV](../docs/categories.en.md#ev) | [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](2026/12/2612.31191.en.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
