@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-25 | [EV](../docs/categories.en.md#ev) | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](2026/12/2612.39766.en.md) | [2612.39766](https://arxiv.org/abs/2612.39766) |
+| 2026-12-25 | [AF](../docs/categories.en.md#af) | [The Harness: One Agent Harness for Anything that Acts](2026/12/2612.39739.en.md) | [2612.39739](https://arxiv.org/abs/2612.39739) |
 | 2026-12-24 | [EV](../docs/categories.en.md#ev) | [How Much of Agent-Benchmark Progress Is Certifiable?](2026/12/2612.36344.en.md) | [2612.36344](https://arxiv.org/abs/2612.36344) |
 | 2026-12-24 | [CU](../docs/categories.en.md#cu) | [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](2026/12/2612.35593.en.md) | [2612.35593](https://arxiv.org/abs/2612.35593) |
 | 2026-12-23 | [SE](../docs/categories.en.md#se) | [Runtime Intervention for Reliable Coding Agents](2026/12/2612.32257.en.md) | [2612.32257](https://arxiv.org/abs/2612.32257) |

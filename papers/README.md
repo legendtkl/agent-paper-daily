@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-25 | [EV](../docs/categories.md#ev) | [WebsiteBench：从浏览器探索到全栈重建](2026/12/2612.39766.md) | [2612.39766](https://arxiv.org/abs/2612.39766) |
+| 2026-12-25 | [AF](../docs/categories.md#af) | [The Harness：机器人与桌面 Agent 的分层控制](2026/12/2612.39739.md) | [2612.39739](https://arxiv.org/abs/2612.39739) |
 | 2026-12-24 | [EV](../docs/categories.md#ev) | [Agent 榜单增益能否推广到新环境](2026/12/2612.36344.md) | [2612.36344](https://arxiv.org/abs/2612.36344) |
 | 2026-12-24 | [CU](../docs/categories.md#cu) | [MiniSkydive：可打断的实时桌面 Agent](2026/12/2612.35593.md) | [2612.35593](https://arxiv.org/abs/2612.35593) |
 | 2026-12-23 | [SE](../docs/categories.md#se) | [ProcPilot：在运行时修复 Coding Agent 的过程缺陷](2026/12/2612.32257.md) | [2612.32257](https://arxiv.org/abs/2612.32257) |

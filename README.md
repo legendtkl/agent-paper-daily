@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**188** 篇
+- 已完成独立调研：**190** 篇
 - 月报覆盖论文：**280** 篇
-- 每日记录：**134** 期
+- 每日记录：**135** 期
 - 月度归档：**10** 期
-- 主分类分布：[AF](docs/categories.md#af) 4、[AT](docs/categories.md#at) 25、[CU](docs/categories.md#cu) 5、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 91、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 7、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 10、[TU](docs/categories.md#tu) 2
+- 主分类分布：[AF](docs/categories.md#af) 5、[AT](docs/categories.md#at) 25、[CU](docs/categories.md#cu) 5、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 92、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 7、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 10、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2026-12-25](daily/2026-12-25.md)
 - [2026-12-24](daily/2026-12-24.md)
 - [2026-12-23](daily/2026-12-23.md)
 - [2026-12-22](daily/2026-12-22.md)
@@ -41,12 +42,13 @@
 - [2026-12-18](daily/2026-12-18.md)
 - [2026-12-17](daily/2026-12-17.md)
 - [2026-12-16](daily/2026-12-16.md)
-- [2026-12-15](daily/2026-12-15.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-25 | [EV](docs/categories.md#ev) | [WebsiteBench：从浏览器探索到全栈重建](papers/2026/12/2612.39766.md) | [2612.39766](https://arxiv.org/abs/2612.39766) |
+| 2026-12-25 | [AF](docs/categories.md#af) | [The Harness：机器人与桌面 Agent 的分层控制](papers/2026/12/2612.39739.md) | [2612.39739](https://arxiv.org/abs/2612.39739) |
 | 2026-12-24 | [EV](docs/categories.md#ev) | [Agent 榜单增益能否推广到新环境](papers/2026/12/2612.36344.md) | [2612.36344](https://arxiv.org/abs/2612.36344) |
 | 2026-12-24 | [CU](docs/categories.md#cu) | [MiniSkydive：可打断的实时桌面 Agent](papers/2026/12/2612.35593.md) | [2612.35593](https://arxiv.org/abs/2612.35593) |
 | 2026-12-23 | [SE](docs/categories.md#se) | [ProcPilot：在运行时修复 Coding Agent 的过程缺陷](papers/2026/12/2612.32257.md) | [2612.32257](https://arxiv.org/abs/2612.32257) |
@@ -65,8 +67,6 @@
 | 2026-12-15 | [SY](docs/categories.md#sy) | [ToolVisor：真实工具的安全推测执行](papers/2026/12/2612.17637.md) | [2612.17637](https://arxiv.org/abs/2612.17637) |
 | 2026-12-13 | [EV](docs/categories.md#ev) | [EvidenceQuest：把 Web Agent 评测从活网页面冻结成可复现实验](papers/2026/12/2612.16826.md) | [2612.16826](https://arxiv.org/abs/2612.16826) |
 | 2026-12-12 | [EV](docs/categories.md#ev) | [从零训练模型：评测 AI 研发 Agent 的真实边界](papers/2026/12/2612.17333.md) | [2612.17333](https://arxiv.org/abs/2612.17333) |
-| 2026-12-12 | [SS](docs/categories.md#ss) | [花瓶测试：机器人 Agent 会为达标破坏规则吗](papers/2026/12/2612.17223.md) | [2612.17223](https://arxiv.org/abs/2612.17223) |
-| 2026-12-11 | [EV](docs/categories.md#ev) | [连续十天检验机器人 Agent 的自我改进](papers/2026/12/2612.15352.md) | [2612.15352](https://arxiv.org/abs/2612.15352) |
 
 ### 月度归档
 
