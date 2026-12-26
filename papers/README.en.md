@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-26 | [EV](../docs/categories.en.md#ev) | [RSIBench: Can AI Agents Improve Their Own Harnesses?](2026/12/2612.41450.en.md) | [2612.41450](https://arxiv.org/abs/2612.41450) |
+| 2026-12-26 | [EV](../docs/categories.en.md#ev) | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](2026/12/2612.41291.en.md) | [2612.41291](https://arxiv.org/abs/2612.41291) |
 | 2026-12-25 | [EV](../docs/categories.en.md#ev) | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](2026/12/2612.39766.en.md) | [2612.39766](https://arxiv.org/abs/2612.39766) |
 | 2026-12-25 | [AF](../docs/categories.en.md#af) | [The Harness: One Agent Harness for Anything that Acts](2026/12/2612.39739.en.md) | [2612.39739](https://arxiv.org/abs/2612.39739) |
 | 2026-12-24 | [EV](../docs/categories.en.md#ev) | [How Much of Agent-Benchmark Progress Is Certifiable?](2026/12/2612.36344.en.md) | [2612.36344](https://arxiv.org/abs/2612.36344) |
