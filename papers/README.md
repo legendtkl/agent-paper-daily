@@ -7,6 +7,7 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-27 | [EV](../docs/categories.md#ev) | [Titrate：用更少执行次数估计 Agent 基准分数](2026/12/2612.40453.md) | [2612.40453](https://arxiv.org/abs/2612.40453) |
 | 2026-12-26 | [EV](../docs/categories.md#ev) | [RSIBench：Agent 自改框架的留出评测](2026/12/2612.41450.md) | [2612.41450](https://arxiv.org/abs/2612.41450) |
 | 2026-12-26 | [EV](../docs/categories.md#ev) | [3DGameAgentBench：多轮需求变更下的功能回归](2026/12/2612.41291.md) | [2612.41291](https://arxiv.org/abs/2612.41291) |
 | 2026-12-25 | [EV](../docs/categories.md#ev) | [WebsiteBench：从浏览器探索到全栈重建](2026/12/2612.39766.md) | [2612.39766](https://arxiv.org/abs/2612.39766) |

@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **192**
+- Independent research notes: **193**
 - Papers covered by monthly reports: **280**
-- Daily updates: **136**
+- Daily updates: **137**
 - Monthly reports: **10**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 5, [AT](docs/categories.en.md#at) 25, [CU](docs/categories.en.md#cu) 5, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 94, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 7, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 5, [AT](docs/categories.en.md#at) 25, [CU](docs/categories.en.md#cu) 5, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 95, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 7, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-27](daily/2026-12-27.en.md)
 - [2026-12-26](daily/2026-12-26.en.md)
 - [2026-12-25](daily/2026-12-25.en.md)
 - [2026-12-24](daily/2026-12-24.en.md)
@@ -41,12 +42,12 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-20](daily/2026-12-20.en.md)
 - [2026-12-19](daily/2026-12-19.en.md)
 - [2026-12-18](daily/2026-12-18.en.md)
-- [2026-12-17](daily/2026-12-17.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-27 | [EV](docs/categories.en.md#ev) | [Titrate: Evaluating LLM agents with fewer executions](papers/2026/12/2612.40453.en.md) | [2612.40453](https://arxiv.org/abs/2612.40453) |
 | 2026-12-26 | [EV](docs/categories.en.md#ev) | [RSIBench: Can AI Agents Improve Their Own Harnesses?](papers/2026/12/2612.41450.en.md) | [2612.41450](https://arxiv.org/abs/2612.41450) |
 | 2026-12-26 | [EV](docs/categories.en.md#ev) | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](papers/2026/12/2612.41291.en.md) | [2612.41291](https://arxiv.org/abs/2612.41291) |
 | 2026-12-25 | [EV](docs/categories.en.md#ev) | [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](papers/2026/12/2612.39766.en.md) | [2612.39766](https://arxiv.org/abs/2612.39766) |
@@ -66,7 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-12-16 | [EV](docs/categories.en.md#ev) | [SWE-SessionSift: Sifting Real Developer Session into Software Agent Tasks](papers/2026/12/2612.20146.en.md) | [2612.20146](https://arxiv.org/abs/2612.20146) |
 | 2026-12-16 | [EV](docs/categories.en.md#ev) | [CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](papers/2026/12/2612.19067.en.md) | [2612.19067](https://arxiv.org/abs/2612.19067) |
 | 2026-12-15 | [EV](docs/categories.en.md#ev) | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](papers/2026/12/2612.18501.en.md) | [2612.18501](https://arxiv.org/abs/2612.18501) |
-| 2026-12-15 | [SY](docs/categories.en.md#sy) | [ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents](papers/2026/12/2612.17637.en.md) | [2612.17637](https://arxiv.org/abs/2612.17637) |
 
 ### Monthly reports
 
