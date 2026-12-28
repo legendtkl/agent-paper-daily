@@ -7,6 +7,7 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2026-12-28 | [EV](../docs/categories.en.md#ev) | [EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?](2026/12/2612.41016.en.md) | [2612.41016](https://arxiv.org/abs/2612.41016) |
 | 2026-12-27 | [EV](../docs/categories.en.md#ev) | [Titrate: Evaluating LLM agents with fewer executions](2026/12/2612.40453.en.md) | [2612.40453](https://arxiv.org/abs/2612.40453) |
 | 2026-12-26 | [EV](../docs/categories.en.md#ev) | [RSIBench: Can AI Agents Improve Their Own Harnesses?](2026/12/2612.41450.en.md) | [2612.41450](https://arxiv.org/abs/2612.41450) |
 | 2026-12-26 | [EV](../docs/categories.en.md#ev) | [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](2026/12/2612.41291.en.md) | [2612.41291](https://arxiv.org/abs/2612.41291) |
