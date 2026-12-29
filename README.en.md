@@ -26,12 +26,13 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 <!-- BEGIN AUTO:OVERVIEW -->
 - Independent research notes: **194**
 - Papers covered by monthly reports: **280**
-- Daily updates: **138**
+- Daily updates: **139**
 - Monthly reports: **10**
 - Primary-category distribution: [AF](docs/categories.en.md#af) 5, [AT](docs/categories.en.md#at) 25, [CU](docs/categories.en.md#cu) 5, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 96, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 7, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2026-12-29](daily/2026-12-29.en.md)
 - [2026-12-28](daily/2026-12-28.en.md)
 - [2026-12-27](daily/2026-12-27.en.md)
 - [2026-12-26](daily/2026-12-26.en.md)
@@ -41,7 +42,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-22](daily/2026-12-22.en.md)
 - [2026-12-21](daily/2026-12-21.en.md)
 - [2026-12-20](daily/2026-12-20.en.md)
-- [2026-12-19](daily/2026-12-19.en.md)
 
 ### Recent paper research
 
