@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2026-12-30 | [CU](../docs/categories.md#cu) | [TickCUA：用小模型处理实时界面提示](2026/12/2612.44286.md) | [2612.44286](https://arxiv.org/abs/2612.44286) |
+| 2026-12-30 | [AT](../docs/categories.md#at) | [Chronicle：实时语音 Agent 的异步委派训练](2026/12/2612.41890.md) | [2612.41890](https://arxiv.org/abs/2612.41890) |
 | 2026-12-28 | [EV](../docs/categories.md#ev) | [EvolvingResearch：需求变化下的多轮深度调研评测](2026/12/2612.41016.md) | [2612.41016](https://arxiv.org/abs/2612.41016) |
 | 2026-12-27 | [EV](../docs/categories.md#ev) | [Titrate：用更少执行次数估计 Agent 基准分数](2026/12/2612.40453.md) | [2612.40453](https://arxiv.org/abs/2612.40453) |
 | 2026-12-26 | [EV](../docs/categories.md#ev) | [RSIBench：Agent 自改框架的留出评测](2026/12/2612.41450.md) | [2612.41450](https://arxiv.org/abs/2612.41450) |
