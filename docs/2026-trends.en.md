@@ -1,8 +1,8 @@
-# 2026 AI Agent paper trends｜January–November
+# 2026 AI Agent paper trends｜January–December
 
 English | [中文](2026-trends.md)
 
-> This page extends the 165-paper January–July historical backfill with 41 daily selections from August, 37 from September, 43 from October, and 35 from November. These archive policies differ and do not form a complete arXiv bibliometric study; counts and category shares must not be interpreted as field-wide popularity.
+> This page extends the 165-paper January–July historical backfill with 41 daily selections from August, 37 from September, 43 from October, 35 from November, and 44 from December. These archive policies differ and do not form a complete arXiv bibliometric study; counts and category shares must not be interpreted as field-wide popularity.
 
 ## Monthly trajectory
 
@@ -19,6 +19,7 @@ English | [中文](2026-trends.md)
 | September | 37 | Harnesses, execution environments, evaluation infrastructure, and cost | Evaluation expanded from final answers to tool schemas, traces, environments, delivery constraints, and budgets. | [2026-09](../monthly/2026-09.en.md) |
 | October | 43 | Auditable harnesses, execution feedback, authorization, and process evaluation | Harnesses became generatable and evolvable, while evaluation separated evidence, traces, scaffolding, permission, and business outcomes. | [2026-10](../monthly/2026-10.en.md) |
 | November | 35 | Execution process, persistent state, recovery, and external evidence | Evaluation moved from final answers to prefixes, checkpoints, sequential state, and scorers; assurance moved further outside the Agent's own narrative. | [2026-11](../monthly/2026-11.en.md) |
+| December | 44 | Generalization, repeatability, and executable criteria | Paired environments and repeated controls distinguish deployment shifts and run variance. Versioned acceptance criteria cover evolving requirements and persistent state. | [2026-12](../monthly/2026-12.en.md) |
 
 ## Cross-month trends
 
@@ -58,9 +59,13 @@ ActiveSaddler, Doc2Harness, RSIHub, and The Trinity directly select harness-trai
 
 Prefix Executability, ReplayRCA, SecondChance, BOBA-Bench, and multi-step SWE score prefixes, recovery checkpoints, and sequential repository state. Memory injection, WikiTrace, GrepMem, handoff summaries, and EvoLink report both the capability gains and contamination risks of persistent state. Truthgate, SPILLWAY, and evaluator-disagreement studies move completion signatures, typed identity, isolated tests, and cross-evaluator evidence outside the Agent's control. This conclusion comes from 35 curated daily selections, 22 of which use EV as the primary category, so it is structurally biased toward evaluation research.
 
+### 10. December ties evaluation claims to environments, repetitions, and acceptance criteria
+
+TwinEnv-Bench isolates deployment shifts in paired environments. The leaderboard generalization and single-run regression studies separate types of transfer and variance under unchanged conditions. 3DGameAgentBench and EvolvingResearch make acceptance depend on the current requirements, while OfficeRL and Skill2Env reuse executable checks in training. The comparison is bounded by the 44 daily selections, including 25 classified primarily as evaluation and benchmarks.
+
 ## Method and evidence changes
 
-| Research layer | Common starting point | Change observed from January to November | Open problem |
+| Research layer | Common starting point | Change observed from January to December | Open problem |
 |---|---|---|---|
 | Training | Fixed trajectories and sparse terminal rewards | Decisive-step signals, self-generated experience, executable verification, and harness-native RL | Reward bias, environment exploits, cost, and transfer |
 | Memory | External retrieval modules | Learnable writes, active forgetting, provenance, cross-Agent transfer, and native state | Compression loss, deletion proof, privacy, and common evaluation |
@@ -70,8 +75,8 @@ Prefix Executability, ReplayRCA, SecondChance, BOBA-Bench, and multi-step SWE sc
 
 ## Interpretation limits
 
-- January–July contains 165 historical backfills, while August through November use deduplicated daily selections. Neither scope estimates field-wide volume or growth.
-- January–July has no complete historical daily-selection pipeline. August through November have daily records, but curated counts still do not measure publication activity.
+- January–July contains 165 historical backfills, while August through December use deduplicated daily selections. Neither scope estimates field-wide volume or growth.
+- January–July has no complete historical daily-selection pipeline. August through December have daily records, but curated counts still do not measure publication activity.
 - Most experimental results are author-reported. The archive checks metadata, paper evidence, and some artifacts, but does not independently reproduce every headline experiment.
 - Preprints may change. Code, data, licenses, and community responses require continuing review.
 - Community activity is evidence of distribution, not a substitute for technical validity.

@@ -25,9 +25,9 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 
 <!-- BEGIN AUTO:OVERVIEW -->
 - Independent research notes: **199**
-- Papers covered by monthly reports: **280**
+- Papers covered by monthly reports: **324**
 - Daily updates: **142**
-- Monthly reports: **10**
+- Monthly reports: **11**
 - Primary-category distribution: [AF](docs/categories.en.md#af) 5, [AT](docs/categories.en.md#at) 26, [CU](docs/categories.en.md#cu) 7, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 98, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 7, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
@@ -70,6 +70,7 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 
 ### Monthly reports
 
+- [2026-12](monthly/2026-12.en.md)
 - [2026-11](monthly/2026-11.en.md)
 - [2026-10](monthly/2026-10.en.md)
 - [2026-09](monthly/2026-09.en.md)

@@ -25,9 +25,9 @@
 
 <!-- BEGIN AUTO:OVERVIEW -->
 - 已完成独立调研：**199** 篇
-- 月报覆盖论文：**280** 篇
+- 月报覆盖论文：**324** 篇
 - 每日记录：**142** 期
-- 月度归档：**10** 期
+- 月度归档：**11** 期
 - 主分类分布：[AF](docs/categories.md#af) 5、[AT](docs/categories.md#at) 26、[CU](docs/categories.md#cu) 7、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 98、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 7、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 10、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
@@ -70,6 +70,7 @@
 
 ### 月度归档
 
+- [2026-12](monthly/2026-12.md)
 - [2026-11](monthly/2026-11.md)
 - [2026-10](monthly/2026-10.md)
 - [2026-09](monthly/2026-09.md)
