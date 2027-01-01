@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2027-01-01 | [EV](../docs/categories.md#ev) | [OmniALE：面向专业音视频交付的 Agent 评测](2027/01/2612.48994.md) | [2612.48994](https://arxiv.org/abs/2612.48994) |
+| 2027-01-01 | [CU](../docs/categories.md#cu) | [SkyCUA：单次前向与按需推理](2027/01/2612.48821.md) | [2612.48821](https://arxiv.org/abs/2612.48821) |
 | 2026-12-31 | [EV](../docs/categories.md#ev) | [Agent 单次回归评测的误判](2026/12/2612.45641.md) | [2612.45641](https://arxiv.org/abs/2612.45641) |
 | 2026-12-30 | [CU](../docs/categories.md#cu) | [TickCUA：用小模型处理实时界面提示](2026/12/2612.44286.md) | [2612.44286](https://arxiv.org/abs/2612.44286) |
 | 2026-12-30 | [AT](../docs/categories.md#at) | [Chronicle：实时语音 Agent 的异步委派训练](2026/12/2612.41890.md) | [2612.41890](https://arxiv.org/abs/2612.41890) |

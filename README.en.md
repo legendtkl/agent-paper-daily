@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **197**
+- Independent research notes: **199**
 - Papers covered by monthly reports: **280**
-- Daily updates: **141**
+- Daily updates: **142**
 - Monthly reports: **10**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 5, [AT](docs/categories.en.md#at) 26, [CU](docs/categories.en.md#cu) 6, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 97, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 7, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 5, [AT](docs/categories.en.md#at) 26, [CU](docs/categories.en.md#cu) 7, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 98, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 7, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2027-01-01](daily/2027-01-01.en.md)
 - [2026-12-31](daily/2026-12-31.en.md)
 - [2026-12-30](daily/2026-12-30.en.md)
 - [2026-12-29](daily/2026-12-29.en.md)
@@ -41,12 +42,13 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-25](daily/2026-12-25.en.md)
 - [2026-12-24](daily/2026-12-24.en.md)
 - [2026-12-23](daily/2026-12-23.en.md)
-- [2026-12-22](daily/2026-12-22.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2027-01-01 | [EV](docs/categories.en.md#ev) | [Omni Agents' Last Exam](papers/2027/01/2612.48994.en.md) | [2612.48994](https://arxiv.org/abs/2612.48994) |
+| 2027-01-01 | [CU](docs/categories.en.md#cu) | [SkyCUA: Towards Real-Time Computer-Use Agents](papers/2027/01/2612.48821.en.md) | [2612.48821](https://arxiv.org/abs/2612.48821) |
 | 2026-12-31 | [EV](docs/categories.en.md#ev) | [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](papers/2026/12/2612.45641.en.md) | [2612.45641](https://arxiv.org/abs/2612.45641) |
 | 2026-12-30 | [CU](docs/categories.en.md#cu) | [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](papers/2026/12/2612.44286.en.md) | [2612.44286](https://arxiv.org/abs/2612.44286) |
 | 2026-12-30 | [AT](docs/categories.en.md#at) | [Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](papers/2026/12/2612.41890.en.md) | [2612.41890](https://arxiv.org/abs/2612.41890) |
@@ -65,8 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-12-21 | [EV](docs/categories.en.md#ev) | [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](papers/2026/12/2612.28044.en.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
 | 2026-12-20 | [SE](docs/categories.en.md#se) | [Self-Induced Livelock in LLM Agent Harnesses](papers/2026/12/2612.29384.en.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
 | 2026-12-19 | [EV](docs/categories.en.md#ev) | [TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents](papers/2026/12/2612.28863.en.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
-| 2026-12-19 | [EV](docs/categories.en.md#ev) | [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](papers/2026/12/2612.27331.en.md) | [2612.27331](https://arxiv.org/abs/2612.27331) |
-| 2026-12-18 | [AT](docs/categories.en.md#at) | [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](papers/2026/12/2612.27067.en.md) | [2612.27067](https://arxiv.org/abs/2612.27067) |
 
 ### Monthly reports
 

@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2027-01-01 | [EV](../docs/categories.en.md#ev) | [Omni Agents' Last Exam](2027/01/2612.48994.en.md) | [2612.48994](https://arxiv.org/abs/2612.48994) |
+| 2027-01-01 | [CU](../docs/categories.en.md#cu) | [SkyCUA: Towards Real-Time Computer-Use Agents](2027/01/2612.48821.en.md) | [2612.48821](https://arxiv.org/abs/2612.48821) |
 | 2026-12-31 | [EV](../docs/categories.en.md#ev) | [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](2026/12/2612.45641.en.md) | [2612.45641](https://arxiv.org/abs/2612.45641) |
 | 2026-12-30 | [CU](../docs/categories.en.md#cu) | [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](2026/12/2612.44286.en.md) | [2612.44286](https://arxiv.org/abs/2612.44286) |
 | 2026-12-30 | [AT](../docs/categories.en.md#at) | [Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents](2026/12/2612.41890.en.md) | [2612.41890](https://arxiv.org/abs/2612.41890) |
