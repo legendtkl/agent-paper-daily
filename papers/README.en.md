@@ -7,6 +7,8 @@ Each page separates the research question, method, experimental evidence, limita
 <!-- BEGIN AUTO:PAPERS -->
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2027-01-02 | [EV](../docs/categories.en.md#ev) | [Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents](2027/01/2612.50281.en.md) | [2612.50281](https://arxiv.org/abs/2612.50281) |
+| 2027-01-02 | [EV](../docs/categories.en.md#ev) | [FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery](2027/01/2612.50110.en.md) | [2612.50110](https://arxiv.org/abs/2612.50110) |
 | 2027-01-01 | [EV](../docs/categories.en.md#ev) | [Omni Agents' Last Exam](2027/01/2612.48994.en.md) | [2612.48994](https://arxiv.org/abs/2612.48994) |
 | 2027-01-01 | [CU](../docs/categories.en.md#cu) | [SkyCUA: Towards Real-Time Computer-Use Agents](2027/01/2612.48821.en.md) | [2612.48821](https://arxiv.org/abs/2612.48821) |
 | 2026-12-31 | [EV](../docs/categories.en.md#ev) | [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](2026/12/2612.45641.en.md) | [2612.45641](https://arxiv.org/abs/2612.45641) |

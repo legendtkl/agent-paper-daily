@@ -24,14 +24,15 @@
 ## 概览
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- 已完成独立调研：**199** 篇
+- 已完成独立调研：**201** 篇
 - 月报覆盖论文：**324** 篇
-- 每日记录：**142** 期
+- 每日记录：**143** 期
 - 月度归档：**11** 期
-- 主分类分布：[AF](docs/categories.md#af) 5、[AT](docs/categories.md#at) 26、[CU](docs/categories.md#cu) 7、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 98、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 7、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 10、[TU](docs/categories.md#tu) 2
+- 主分类分布：[AF](docs/categories.md#af) 5、[AT](docs/categories.md#at) 26、[CU](docs/categories.md#cu) 7、[EA](docs/categories.md#ea) 3、[EV](docs/categories.md#ev) 100、[KM](docs/categories.md#km) 6、[LT](docs/categories.md#lt) 11、[MA](docs/categories.md#ma) 4、[MV](docs/categories.md#mv) 1、[RA](docs/categories.md#ra) 4、[RP](docs/categories.md#rp) 2、[SE](docs/categories.md#se) 7、[SS](docs/categories.md#ss) 13、[SY](docs/categories.md#sy) 10、[TU](docs/categories.md#tu) 2
 
 ### 最近每日更新
 
+- [2027-01-02](daily/2027-01-02.md)
 - [2027-01-01](daily/2027-01-01.md)
 - [2026-12-31](daily/2026-12-31.md)
 - [2026-12-30](daily/2026-12-30.md)
@@ -41,12 +42,13 @@
 - [2026-12-26](daily/2026-12-26.md)
 - [2026-12-25](daily/2026-12-25.md)
 - [2026-12-24](daily/2026-12-24.md)
-- [2026-12-23](daily/2026-12-23.md)
 
 ### 最近收录论文
 
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2027-01-02 | [EV](docs/categories.md#ev) | [Procedo：从成功轨迹学习电脑操作 Agent 的过程评测](papers/2027/01/2612.50281.md) | [2612.50281](https://arxiv.org/abs/2612.50281) |
+| 2027-01-02 | [EV](docs/categories.md#ev) | [FD-ToolBench：全双工语音 Agent 的工具调用与异步交付](papers/2027/01/2612.50110.md) | [2612.50110](https://arxiv.org/abs/2612.50110) |
 | 2027-01-01 | [EV](docs/categories.md#ev) | [OmniALE：面向专业音视频交付的 Agent 评测](papers/2027/01/2612.48994.md) | [2612.48994](https://arxiv.org/abs/2612.48994) |
 | 2027-01-01 | [CU](docs/categories.md#cu) | [SkyCUA：单次前向与按需推理](papers/2027/01/2612.48821.md) | [2612.48821](https://arxiv.org/abs/2612.48821) |
 | 2026-12-31 | [EV](docs/categories.md#ev) | [Agent 单次回归评测的误判](papers/2026/12/2612.45641.md) | [2612.45641](https://arxiv.org/abs/2612.45641) |
@@ -65,8 +67,6 @@
 | 2026-12-22 | [EV](docs/categories.md#ev) | [从论文复现实验生成可验证长程 Agent 任务](papers/2026/12/2612.31191.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
 | 2026-12-22 | [SY](docs/categories.md#sy) | [把计算机 Agent 的提议与生效权限分开](papers/2026/12/2612.29645.md) | [2612.29645](https://arxiv.org/abs/2612.29645) |
 | 2026-12-21 | [EV](docs/categories.md#ev) | [长程 Agent 评测的可组合运行时与断点恢复](papers/2026/12/2612.28044.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
-| 2026-12-20 | [SE](docs/categories.md#se) | [Agent Harness 的自诱导活锁：上下文压缩如何制造无进展循环](papers/2026/12/2612.29384.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
-| 2026-12-19 | [EV](docs/categories.md#ev) | [TwinEnv-Bench：单变量环境变化让 Agent 成功率减半](papers/2026/12/2612.28863.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
 
 ### 月度归档
 

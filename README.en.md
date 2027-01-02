@@ -24,14 +24,15 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 ## Overview
 
 <!-- BEGIN AUTO:OVERVIEW -->
-- Independent research notes: **199**
+- Independent research notes: **201**
 - Papers covered by monthly reports: **324**
-- Daily updates: **142**
+- Daily updates: **143**
 - Monthly reports: **11**
-- Primary-category distribution: [AF](docs/categories.en.md#af) 5, [AT](docs/categories.en.md#at) 26, [CU](docs/categories.en.md#cu) 7, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 98, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 7, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
+- Primary-category distribution: [AF](docs/categories.en.md#af) 5, [AT](docs/categories.en.md#at) 26, [CU](docs/categories.en.md#cu) 7, [EA](docs/categories.en.md#ea) 3, [EV](docs/categories.en.md#ev) 100, [KM](docs/categories.en.md#km) 6, [LT](docs/categories.en.md#lt) 11, [MA](docs/categories.en.md#ma) 4, [MV](docs/categories.en.md#mv) 1, [RA](docs/categories.en.md#ra) 4, [RP](docs/categories.en.md#rp) 2, [SE](docs/categories.en.md#se) 7, [SS](docs/categories.en.md#ss) 13, [SY](docs/categories.en.md#sy) 10, [TU](docs/categories.en.md#tu) 2
 
 ### Recent daily updates
 
+- [2027-01-02](daily/2027-01-02.en.md)
 - [2027-01-01](daily/2027-01-01.en.md)
 - [2026-12-31](daily/2026-12-31.en.md)
 - [2026-12-30](daily/2026-12-30.en.md)
@@ -41,12 +42,13 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 - [2026-12-26](daily/2026-12-26.en.md)
 - [2026-12-25](daily/2026-12-25.en.md)
 - [2026-12-24](daily/2026-12-24.en.md)
-- [2026-12-23](daily/2026-12-23.en.md)
 
 ### Recent paper research
 
 | Date | Primary | Paper | arXiv |
 |---|---|---|---|
+| 2027-01-02 | [EV](docs/categories.en.md#ev) | [Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents](papers/2027/01/2612.50281.en.md) | [2612.50281](https://arxiv.org/abs/2612.50281) |
+| 2027-01-02 | [EV](docs/categories.en.md#ev) | [FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery](papers/2027/01/2612.50110.en.md) | [2612.50110](https://arxiv.org/abs/2612.50110) |
 | 2027-01-01 | [EV](docs/categories.en.md#ev) | [Omni Agents' Last Exam](papers/2027/01/2612.48994.en.md) | [2612.48994](https://arxiv.org/abs/2612.48994) |
 | 2027-01-01 | [CU](docs/categories.en.md#cu) | [SkyCUA: Towards Real-Time Computer-Use Agents](papers/2027/01/2612.48821.en.md) | [2612.48821](https://arxiv.org/abs/2612.48821) |
 | 2026-12-31 | [EV](docs/categories.en.md#ev) | [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](papers/2026/12/2612.45641.en.md) | [2612.45641](https://arxiv.org/abs/2612.45641) |
@@ -65,8 +67,6 @@ A curated stream of AI Agent papers with independent research notes. Content is 
 | 2026-12-22 | [EV](docs/categories.en.md#ev) | [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](papers/2026/12/2612.31191.en.md) | [2612.31191](https://arxiv.org/abs/2612.31191) |
 | 2026-12-22 | [SY](docs/categories.en.md#sy) | [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](papers/2026/12/2612.29645.en.md) | [2612.29645](https://arxiv.org/abs/2612.29645) |
 | 2026-12-21 | [EV](docs/categories.en.md#ev) | [Ageval: Composable and Durable Framework for Evaluating Long-Running Agents](papers/2026/12/2612.28044.en.md) | [2612.28044](https://arxiv.org/abs/2612.28044) |
-| 2026-12-20 | [SE](docs/categories.en.md#se) | [Self-Induced Livelock in LLM Agent Harnesses](papers/2026/12/2612.29384.en.md) | [2612.29384](https://arxiv.org/abs/2612.29384) |
-| 2026-12-19 | [EV](docs/categories.en.md#ev) | [TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents](papers/2026/12/2612.28863.en.md) | [2612.28863](https://arxiv.org/abs/2612.28863) |
 
 ### Monthly reports
 

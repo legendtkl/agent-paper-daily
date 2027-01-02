@@ -7,6 +7,8 @@
 <!-- BEGIN AUTO:PAPERS -->
 | 日期 | 主分类 | 论文 | arXiv |
 |---|---|---|---|
+| 2027-01-02 | [EV](../docs/categories.md#ev) | [Procedo：从成功轨迹学习电脑操作 Agent 的过程评测](2027/01/2612.50281.md) | [2612.50281](https://arxiv.org/abs/2612.50281) |
+| 2027-01-02 | [EV](../docs/categories.md#ev) | [FD-ToolBench：全双工语音 Agent 的工具调用与异步交付](2027/01/2612.50110.md) | [2612.50110](https://arxiv.org/abs/2612.50110) |
 | 2027-01-01 | [EV](../docs/categories.md#ev) | [OmniALE：面向专业音视频交付的 Agent 评测](2027/01/2612.48994.md) | [2612.48994](https://arxiv.org/abs/2612.48994) |
 | 2027-01-01 | [CU](../docs/categories.md#cu) | [SkyCUA：单次前向与按需推理](2027/01/2612.48821.md) | [2612.48821](https://arxiv.org/abs/2612.48821) |
 | 2026-12-31 | [EV](../docs/categories.md#ev) | [Agent 单次回归评测的误判](2026/12/2612.45641.md) | [2612.45641](https://arxiv.org/abs/2612.45641) |
